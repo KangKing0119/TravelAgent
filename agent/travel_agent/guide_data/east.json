@@ -1,0 +1,1349 @@
+[
+  {
+    "name": "上海",
+    "aliases": [
+      "shanghai"
+    ],
+    "summary": "黄浦江两岸漫步，在展馆和街巷里看海派城市风貌。",
+    "tags": [
+      "人文历史",
+      "摄影",
+      "美食"
+    ],
+    "hotel_area": "人民广场或南京东路地铁沿线",
+    "lunch": "本帮面馆 / 葱油拌面",
+    "dinner": "本帮菜馆 / 红烧肉",
+    "sources": [
+      {
+        "id": "sh-src-bund",
+        "title": "上海市政府 · 外滩风景区",
+        "url": "https://www.shanghai.gov.cn/citywalk/20260625/9dfb6f86b9664e018607b5cc9ec9a53c.html"
+      },
+      {
+        "id": "sh-src-east",
+        "title": "上海市政府 · 上海博物馆东馆",
+        "url": "https://www.shanghai.gov.cn/pdwl/20260615/f8fd3ced45e642ea8bcd124139fe623c.html"
+      },
+      {
+        "id": "sh-src-pudong",
+        "title": "上海市政府 · 浦东文旅路线",
+        "url": "https://www.shanghai.gov.cn/nw17239/20260525/e9c2833d63a04457b625bfcc2d615b06.html"
+      },
+      {
+        "id": "sh-src-party",
+        "title": "上海市政府 · 黄浦文博与参观信息",
+        "url": "https://www.shanghai.gov.cn/hpfy/index.html"
+      }
+    ],
+    "places": [
+      {
+        "id": "sh-guide-bund",
+        "name": "外滩滨江步道",
+        "area": "黄浦江外滩",
+        "description": "选一段黄浦江步道，顺路观察沿江近代建筑。",
+        "tags": [
+          "户外",
+          "历史",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 80,
+        "ticket": 0,
+        "sources": [
+          "sh-src-bund"
+        ]
+      },
+      {
+        "id": "sh-guide-east-museum",
+        "name": "上海博物馆东馆",
+        "area": "浦东世纪大道",
+        "description": "挑选一两个古代艺术展厅慢看，特展票务另核。",
+        "tags": [
+          "室内",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 95,
+        "ticket": 0,
+        "sources": [
+          "sh-src-east"
+        ],
+        "closed_days": [
+          1
+        ],
+        "hours": [
+          600,
+          1080
+        ]
+      },
+      {
+        "id": "sh-guide-century-park",
+        "name": "世纪公园",
+        "area": "浦东世纪大道",
+        "description": "沿园内湖边选短线散步，园内收费体验另计。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "亲子"
+        ],
+        "minutes": 80,
+        "ticket": 0,
+        "sources": [
+          "sh-src-pudong"
+        ]
+      },
+      {
+        "id": "sh-guide-party-museum",
+        "name": "中共一大纪念馆",
+        "area": "黄浦新天地",
+        "description": "以基本陈列为主，了解会址与建党历史。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "sh-src-party"
+        ],
+        "closed_days": [
+          0
+        ],
+        "hours": [
+          540,
+          1020
+        ]
+      }
+    ]
+  },
+  {
+    "name": "宁波",
+    "aliases": [
+      "ningbo"
+    ],
+    "summary": "从月湖书香走到三江口，串起古城和港口记忆。",
+    "tags": [
+      "人文历史",
+      "自然风光",
+      "摄影"
+    ],
+    "hotel_area": "鼓楼或东门口地铁沿线",
+    "lunch": "宁波汤圆 / 海鲜面",
+    "dinner": "宁波家常菜 / 苔条小食",
+    "sources": [
+      {
+        "id": "nb-src-lake",
+        "title": "天一阁·月湖景区管理办公室 · 景区指南",
+        "url": "https://nbtygyh.haishu.gov.cn/"
+      },
+      {
+        "id": "nb-src-museum",
+        "title": "宁波博物院 · 参观信息",
+        "url": "https://www.nbmuseum.cn/art/2023/5/17/art_20379_1869.html"
+      },
+      {
+        "id": "nb-src-bund",
+        "title": "宁波市企业综合服务平台 · 老外滩示范步行街",
+        "url": "https://qf.ningbo.gov.cn/qfpt/fwbk/swfw/kfxw/dwmy/art/2025/art_d2038892a411412aad813a6ef96caa85.html"
+      }
+    ],
+    "places": [
+      {
+        "id": "nb-guide-museum",
+        "name": "宁波博物馆",
+        "area": "鄞州中心区",
+        "description": "选择宁波历史类展陈，馆内游览适合雨天。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "nb-src-museum"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "nb-guide-moon-lake",
+        "name": "月湖公园",
+        "area": "海曙月湖",
+        "description": "在老城湖边选一小段步道，留时间休息看水景。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "摄影"
+        ],
+        "minutes": 65,
+        "ticket": 0,
+        "sources": [
+          "nb-src-lake"
+        ]
+      },
+      {
+        "id": "nb-guide-tianyi",
+        "name": "天一阁藏书文化区",
+        "area": "海曙月湖",
+        "description": "由院落和展陈了解古代藏书。周一上午例行闭园，出发前再核对当日开放。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "经典"
+        ],
+        "minutes": 85,
+        "ticket": 30,
+        "sources": [
+          "nb-src-lake"
+        ],
+        "hours": [
+          810,
+          1020
+        ]
+      },
+      {
+        "id": "nb-guide-old-bund",
+        "name": "宁波老外滩",
+        "area": "江北三江口",
+        "description": "沿街区走一段，看看港口城市的近代建筑和街巷。",
+        "tags": [
+          "户外",
+          "文化",
+          "摄影",
+          "美食",
+          "经典"
+        ],
+        "minutes": 70,
+        "ticket": 0,
+        "sources": [
+          "nb-src-bund"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "无锡",
+    "aliases": [
+      "wuxi"
+    ],
+    "summary": "沿古运河看市井，在湖畔和古镇留些散步时间。",
+    "tags": [
+      "人文历史",
+      "自然风光",
+      "美食"
+    ],
+    "hotel_area": "三阳广场或南禅寺地铁沿线",
+    "lunch": "无锡小笼 / 馄饨",
+    "dinner": "无锡家常菜 / 酱排骨",
+    "sources": [
+      {
+        "id": "wx-src-museum",
+        "title": "无锡博物院 · 导览与开放信息",
+        "url": "https://www.wxmuseum.cn/Services/Details/Guide"
+      },
+      {
+        "id": "wx-src-scenic",
+        "title": "无锡市文旅局 · 旅游等级景区名录",
+        "url": "https://crtt.wuxi.gov.cn/doc/2024/09/24/4272307.shtml"
+      },
+      {
+        "id": "wx-src-huishan",
+        "title": "无锡市政府 · 惠山古镇游览手册",
+        "url": "https://www.wuxi.gov.cn/doc/2024/12/20/4460178.shtml"
+      }
+    ],
+    "places": [
+      {
+        "id": "wx-guide-museum",
+        "name": "无锡博物院",
+        "area": "太湖广场",
+        "description": "挑一两个文物展厅，了解无锡地方历史。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "wx-src-museum"
+        ],
+        "closed_days": [
+          0
+        ],
+        "hours": [
+          540,
+          1020
+        ]
+      },
+      {
+        "id": "wx-guide-huishan",
+        "name": "惠山古镇历史街区",
+        "area": "梁溪古城",
+        "description": "只游古镇公共街巷，入祠堂、名园或古迹区前另查票务。",
+        "tags": [
+          "户外",
+          "文化",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "wx-src-scenic",
+          "wx-src-huishan"
+        ]
+      },
+      {
+        "id": "wx-guide-canal",
+        "name": "清名桥古运河街区",
+        "area": "梁溪古城",
+        "description": "从南长街选择一段沿河步道，游船另计。",
+        "tags": [
+          "户外",
+          "历史",
+          "美食",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "wx-src-scenic"
+        ]
+      },
+      {
+        "id": "wx-guide-liyuan",
+        "name": "蠡园公园",
+        "area": "蠡湖东岸",
+        "description": "以临湖园林步行为主，入园票价按季节核对。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "摄影"
+        ],
+        "minutes": 90,
+        "ticket": 45,
+        "sources": [
+          "wx-src-scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "温州",
+    "aliases": [
+      "wenzhou"
+    ],
+    "summary": "在瓯江边和老城里转转，尝几样温州小吃。",
+    "tags": [
+      "人文历史",
+      "摄影",
+      "美食"
+    ],
+    "hotel_area": "五马街或大南门商圈周边",
+    "lunch": "温州糯米饭 / 鱼丸汤",
+    "dinner": "瓯菜小馆 / 海鲜面",
+    "sources": [
+      {
+        "id": "wz-src-museum",
+        "title": "温州博物馆 · 参观须知",
+        "url": "https://www.wzmuseum.cn/Col/Col66/Index.aspx"
+      },
+      {
+        "id": "wz-src-route",
+        "title": "温州市政府 · 瓯江与鹿城文旅线路",
+        "url": "https://www.wzzx.gov.cn/art/2023/10/9/art_1229003581_58878457.html"
+      },
+      {
+        "id": "wz-src-island",
+        "title": "浙江省社科联 · 江心屿景区运营",
+        "url": "https://www.zjskw.gov.cn/col/col1229514868/art/2026/art_8187758782a041e38657d23b4aa8a3fb.html"
+      },
+      {
+        "id": "wz-src-park",
+        "title": "温州市人大 · 鹿城白鹿洲公园",
+        "url": "https://wzrd.wenzhou.gov.cn/art/2023/4/3/art_1382130_58916265.html"
+      }
+    ],
+    "places": [
+      {
+        "id": "wz-guide-museum",
+        "name": "温州博物馆",
+        "area": "温州世纪广场",
+        "description": "以地方历史展陈为主，出发前核对当期临展及入馆要求。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 95,
+        "ticket": 0,
+        "sources": [
+          "wz-src-museum"
+        ],
+        "closed_days": [
+          0
+        ],
+        "hours": [
+          540,
+          1020
+        ]
+      },
+      {
+        "id": "wz-guide-wuma",
+        "name": "五马历史文化街区",
+        "area": "鹿城老城",
+        "description": "沿主街看老字号和城市街巷，择一处休息。",
+        "tags": [
+          "户外",
+          "文化",
+          "美食",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 70,
+        "ticket": 0,
+        "sources": [
+          "wz-src-route"
+        ]
+      },
+      {
+        "id": "wz-guide-jiangxin",
+        "name": "江心屿景区",
+        "area": "瓯江江心屿",
+        "description": "选岛上短线，入岛前核对往返渡轮、候船时间及票价。",
+        "tags": [
+          "户外",
+          "自然",
+          "历史",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 100,
+        "ticket": 45,
+        "sources": [
+          "wz-src-route",
+          "wz-src-island"
+        ]
+      },
+      {
+        "id": "wz-guide-bailuzhou",
+        "name": "白鹿洲公园",
+        "area": "鹿城大南",
+        "description": "沿公园公共步道短走，亲子设施可按体力选择。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "亲子"
+        ],
+        "minutes": 65,
+        "ticket": 0,
+        "sources": [
+          "wz-src-park"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "金华",
+    "aliases": [
+      "jinhua"
+    ],
+    "summary": "婺江边看老城，花一点时间了解诗歌与地方历史。",
+    "tags": [
+      "人文历史",
+      "自然风光",
+      "休闲"
+    ],
+    "hotel_area": "婺州古城或金华站交通沿线",
+    "lunch": "金华酥饼 / 金华汤包",
+    "dinner": "婺州地方菜 / 火腿菜",
+    "sources": [
+      {
+        "id": "jh-src-museum",
+        "title": "婺州古城 · 金华博物馆",
+        "url": "https://www.wuzhougucheng.com/news/show-2359.html"
+      },
+      {
+        "id": "jh-src-old",
+        "title": "婺州古城 · 古子城历史文化景观",
+        "url": "https://www.wuzhougucheng.com/news/show-167.html"
+      },
+      {
+        "id": "jh-src-aiqing",
+        "title": "文化和旅游部 · 艾青纪念馆及周边",
+        "url": "https://www.mct.gov.cn/whzx/qgwhxxlb/zj/201502/t20150228_785912.htm"
+      }
+    ],
+    "places": [
+      {
+        "id": "jh-guide-museum",
+        "name": "金华市博物馆",
+        "area": "婺州古城",
+        "description": "从地方文物了解婺州历史，临展和入馆安排以馆方为准。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "jh-src-museum"
+        ],
+        "closed_days": [
+          0
+        ],
+        "hours": [
+          540,
+          990
+        ]
+      },
+      {
+        "id": "jh-guide-oldcity",
+        "name": "古子城历史文化街区",
+        "area": "婺州古城",
+        "description": "从古城街巷看传统建筑，单独收费场馆另查。",
+        "tags": [
+          "户外",
+          "历史",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "jh-src-old"
+        ]
+      },
+      {
+        "id": "jh-guide-aiqing-museum",
+        "name": "艾青纪念馆",
+        "area": "婺江东路",
+        "description": "参观诗人生平陈列，结合感兴趣的作品慢读。",
+        "tags": [
+          "室内",
+          "文化",
+          "历史"
+        ],
+        "minutes": 65,
+        "ticket": 0,
+        "sources": [
+          "jh-src-aiqing"
+        ]
+      },
+      {
+        "id": "jh-guide-wuzhou-park",
+        "name": "婺州公园",
+        "area": "婺江东路",
+        "description": "在纪念馆旁的公园稍作休息，也可补一段近水步行。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "摄影"
+        ],
+        "minutes": 60,
+        "ticket": 0,
+        "sources": [
+          "jh-src-aiqing"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "常州",
+    "aliases": [
+      "changzhou"
+    ],
+    "summary": "在常州老城沿运河慢游，留一段时间逛博物馆。",
+    "tags": [
+      "人文历史",
+      "自然风光",
+      "亲子"
+    ],
+    "hotel_area": "文化宫或常州站沿线",
+    "lunch": "常州大麻糕 / 银丝面",
+    "dinner": "常州家常菜 / 萝卜干小菜",
+    "sources": [
+      {
+        "id": "cz-src-museum",
+        "title": "常州市文广旅局 · 常州博物馆参观资讯",
+        "url": "https://wglj.changzhou.gov.cn/content/suitable/show?catid=12251&id=91660"
+      },
+      {
+        "id": "cz-src-lanes",
+        "title": "常州市委组织部 · 青果巷历史街区",
+        "url": "https://zg.changzhou.gov.cn/content/suitable/show?catid=2206&id=56958"
+      },
+      {
+        "id": "cz-src-parks",
+        "title": "常州市交通运输局 · 古运河沿线公共交通与景点",
+        "url": "https://jtj.changzhou.gov.cn/html/jtj/2024/MFALKOFC_0919/216676.html"
+      }
+    ],
+    "places": [
+      {
+        "id": "cz-guide-museum",
+        "name": "常州博物馆",
+        "area": "新北文化广场",
+        "description": "按兴趣选择常州历史或自然类展陈，临展以馆方为准。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "cz-src-museum"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "cz-guide-qingguo",
+        "name": "青果巷历史文化街区",
+        "area": "古运河老城",
+        "description": "逛古巷和运河边公共空间，单独参观院落前确认开放。",
+        "tags": [
+          "户外",
+          "历史",
+          "美食",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "cz-src-lanes",
+          "cz-src-parks"
+        ]
+      },
+      {
+        "id": "cz-guide-hongmei",
+        "name": "红梅公园",
+        "area": "古运河老城",
+        "description": "按体力走一段公园水边步道，收费设施另计。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "亲子"
+        ],
+        "minutes": 80,
+        "ticket": 0,
+        "sources": [
+          "cz-src-parks"
+        ]
+      },
+      {
+        "id": "cz-guide-dongpo",
+        "name": "东坡公园",
+        "area": "古运河老城",
+        "description": "从园林步道观赏运河，留出歇脚时间。",
+        "tags": [
+          "户外",
+          "文化",
+          "休闲",
+          "摄影"
+        ],
+        "minutes": 65,
+        "ticket": 0,
+        "sources": [
+          "cz-src-parks"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "南通",
+    "aliases": [
+      "nantong"
+    ],
+    "summary": "沿濠河走走，从近代文博和城里街巷认识江海门户。",
+    "tags": [
+      "人文历史",
+      "自然风光",
+      "休闲"
+    ],
+    "hotel_area": "濠河或和平桥地铁沿线",
+    "lunch": "南通文蛤饼 / 面馆",
+    "dinner": "江海家常菜 / 文蛤菜",
+    "sources": [
+      {
+        "id": "nt-src-haohe",
+        "title": "上海市政府 · 南通濠河、博物苑及寺街路线",
+        "url": "https://www.shanghai.gov.cn/nw17239/20260624/00d2e2878af3426cbe2653b4e52e138b.html"
+      },
+      {
+        "id": "nt-src-art",
+        "title": "南通市政府 · 南通美术馆馆讯",
+        "url": "https://en.nantong.gov.cn/2024-05/10/c_985976.htm"
+      }
+    ],
+    "places": [
+      {
+        "id": "nt-guide-museum",
+        "name": "南通博物苑室内陈列",
+        "area": "濠河老城",
+        "description": "以室内基本陈列为主，收费体验和单独场馆另核。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 95,
+        "ticket": 0,
+        "sources": [
+          "nt-src-haohe"
+        ],
+        "closed_days": [
+          0
+        ],
+        "hours": [
+          540,
+          1020
+        ]
+      },
+      {
+        "id": "nt-guide-haohe",
+        "name": "濠河滨水步道",
+        "area": "濠河老城",
+        "description": "选择一段环河岸线走走，观光船费用另计。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "nt-src-haohe"
+        ]
+      },
+      {
+        "id": "nt-guide-temple-lane",
+        "name": "寺街西南营历史文化街区",
+        "area": "濠河老城",
+        "description": "沿公共街巷看老城民居，避免把整片街区一次走完。",
+        "tags": [
+          "户外",
+          "历史",
+          "文化",
+          "摄影"
+        ],
+        "minutes": 65,
+        "ticket": 0,
+        "sources": [
+          "nt-src-haohe"
+        ]
+      },
+      {
+        "id": "nt-guide-art-museum",
+        "name": "南通美术馆",
+        "area": "紫琅湖文化片区",
+        "description": "查看当期展讯后选择感兴趣的室内展厅。",
+        "tags": [
+          "室内",
+          "文化",
+          "艺术",
+          "休闲"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "nt-src-art"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "嘉兴",
+    "aliases": [
+      "jiaxing"
+    ],
+    "summary": "从南湖岸边走回水乡街巷，感受嘉禾老城。",
+    "tags": [
+      "人文历史",
+      "自然风光",
+      "美食"
+    ],
+    "hotel_area": "南湖或月河周边",
+    "lunch": "嘉兴粽子 / 面馆",
+    "dinner": "嘉禾家常菜 / 酱鸭",
+    "sources": [
+      {
+        "id": "jx-src-museum",
+        "title": "嘉兴博物馆 · 参观与展览",
+        "url": "https://www.jiaxingmuseum.com/"
+      },
+      {
+        "id": "jx-src-nanhu",
+        "title": "文化和旅游部 · 嘉兴市南湖旅游区",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=34885"
+      },
+      {
+        "id": "jx-src-oldtown",
+        "title": "嘉兴市文物保护网 · 子城、南湖与月河线路",
+        "url": "https://www.jxwwbh.cn/ArticleShow.aspx?ID=9634"
+      },
+      {
+        "id": "jx-src-museum-intro",
+        "title": "浙江省政府英文网 · 嘉兴博物馆",
+        "url": "https://www.ezhejiang.gov.cn/jiaxing/2025-01/10/c_1063769.htm"
+      }
+    ],
+    "places": [
+      {
+        "id": "jx-guide-museum",
+        "name": "嘉兴博物馆",
+        "area": "南湖文化片区",
+        "description": "选地方历史展厅，了解嘉禾地区的生活与文物。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "jx-src-museum",
+          "jx-src-museum-intro"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "jx-guide-nanhu-shore",
+        "name": "南湖旅游区环湖步道",
+        "area": "南湖文化片区",
+        "description": "在湖岸选一段往返路线，登岛和游船另查票价与班次。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 80,
+        "ticket": 0,
+        "sources": [
+          "jx-src-nanhu"
+        ]
+      },
+      {
+        "id": "jx-guide-yuehe",
+        "name": "月河历史街区",
+        "area": "嘉兴老城",
+        "description": "在河埠和旧街巷之间散步，顺路尝粽子小食。",
+        "tags": [
+          "户外",
+          "历史",
+          "美食",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "jx-src-oldtown"
+        ]
+      },
+      {
+        "id": "jx-guide-zicheng",
+        "name": "嘉兴子城考古遗址公园",
+        "area": "嘉兴老城",
+        "description": "优先游园区公共空间和城楼外部，开放展厅以现场为准。",
+        "tags": [
+          "户外",
+          "历史",
+          "文化",
+          "摄影"
+        ],
+        "minutes": 65,
+        "ticket": 0,
+        "sources": [
+          "jx-src-oldtown"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "徐州",
+    "aliases": [
+      "xuzhou"
+    ],
+    "summary": "上午看两汉文物，下午在彭城老街或云龙湖边散步。",
+    "tags": [
+      "人文历史",
+      "自然风光",
+      "美食"
+    ],
+    "hotel_area": "彭城广场或户部山地铁沿线",
+    "lunch": "徐州烙馍 / 米线",
+    "dinner": "徐州家常菜 / 地锅鸡",
+    "sources": [
+      {
+        "id": "xz-src-museum",
+        "title": "江苏省委宣传部 · 徐州博物馆汉代文物展讯",
+        "url": "https://www.jsxc.gov.cn/whwy/whcy/202606/t20260614_93397.shtml"
+      },
+      {
+        "id": "xz-src-lake",
+        "title": "云龙湖风景名胜区管理委员会 · 景区综述",
+        "url": "https://www.ylhjq.cn/index.php?c=category&id=1"
+      },
+      {
+        "id": "xz-src-old",
+        "title": "文化和旅游部 · 户部山—回龙窝历史街区",
+        "url": "https://zwgk.mct.gov.cn/zfxxgkml/zykf/202312/t20231227_950533.html"
+      }
+    ],
+    "places": [
+      {
+        "id": "xz-guide-museum",
+        "name": "徐州博物馆",
+        "area": "云龙山北麓",
+        "description": "集中参观汉代文物展厅，提前确认预约和进馆渠道。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 100,
+        "ticket": 0,
+        "sources": [
+          "xz-src-museum"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "xz-guide-long-lake",
+        "name": "云龙湖湖滨步道",
+        "area": "云龙湖山水片区",
+        "description": "选靠近公交站的湖滨路段，水上项目另计。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 85,
+        "ticket": 0,
+        "sources": [
+          "xz-src-lake"
+        ]
+      },
+      {
+        "id": "xz-guide-long-hill",
+        "name": "云龙山北麓步道",
+        "area": "云龙山北麓",
+        "description": "在北麓选短段步行，有台阶，体力不足时可在山脚停留。",
+        "tags": [
+          "户外",
+          "自然",
+          "摄影"
+        ],
+        "minutes": 70,
+        "ticket": 0,
+        "sources": [
+          "xz-src-lake"
+        ]
+      },
+      {
+        "id": "xz-guide-oldcity",
+        "name": "户部山—回龙窝历史街区",
+        "area": "彭城老城",
+        "description": "沿历史街区看民居和庭院外观，收费古迹另行核对。",
+        "tags": [
+          "户外",
+          "文化",
+          "历史",
+          "美食",
+          "经典"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "xz-src-old"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "台州",
+    "aliases": [
+      "taizhou",
+      "taizhou zhejiang"
+    ],
+    "summary": "在椒江找山海文脉，逛港城老街和旧城遗址。",
+    "tags": [
+      "人文历史",
+      "摄影",
+      "美食"
+    ],
+    "hotel_area": "椒江市民广场或海门老街周边",
+    "lunch": "台州食饼筒 / 姜汤面",
+    "dinner": "台州家常菜 / 海鲜小菜",
+    "sources": [
+      {
+        "id": "tz-src-museum",
+        "title": "浙江省政府英文网 · 台州博物馆与山海文化",
+        "url": "https://www.ezhejiang.gov.cn/etaizhou/2023-03/21/c_875202.htm"
+      },
+      {
+        "id": "tz-src-old",
+        "title": "台州市委党史研究室 · 海门八景",
+        "url": "https://tzsz.zjtz.gov.cn/col/col1229142713/art/2025/art_b1e9e6cb517940e79fb734fe7b82841a.html"
+      },
+      {
+        "id": "tz-src-qi",
+        "title": "椒江区传媒中心 · 戚继光纪念馆开放信息",
+        "url": "https://m.thepaper.cn/newsDetail_forward_34101773"
+      }
+    ],
+    "places": [
+      {
+        "id": "tz-guide-museum",
+        "name": "台州市博物馆",
+        "area": "椒江市民广场",
+        "description": "按兴趣看台州历史或民俗基本陈列，入馆要求请核对当期公告。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "tz-src-museum"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "tz-guide-haimen",
+        "name": "海门老街",
+        "area": "椒江海门",
+        "description": "走一段老街街巷，顺路看看港城近代建筑。",
+        "tags": [
+          "户外",
+          "历史",
+          "美食",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 70,
+        "ticket": 0,
+        "sources": [
+          "tz-src-old"
+        ]
+      },
+      {
+        "id": "tz-guide-qijiguang",
+        "name": "戚继光纪念馆",
+        "area": "椒江东山",
+        "description": "了解海门卫城与抗倭历史，以馆方当日开放信息为准。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化"
+        ],
+        "minutes": 65,
+        "ticket": 0,
+        "sources": [
+          "tz-src-old",
+          "tz-src-qi"
+        ]
+      },
+      {
+        "id": "tz-guide-yanqing",
+        "name": "晏清门遗址周边",
+        "area": "椒江东山",
+        "description": "沿东山城头周边公共步行空间看古城遗存，避开台阶较多的路段。",
+        "tags": [
+          "户外",
+          "历史",
+          "摄影"
+        ],
+        "minutes": 55,
+        "ticket": 0,
+        "sources": [
+          "tz-src-old"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "绍兴",
+    "aliases": [
+      "shaoxing"
+    ],
+    "summary": "沿绍兴古城水巷寻文学旧迹，穿插越地文物与园林。",
+    "tags": [
+      "人文历史",
+      "摄影",
+      "美食"
+    ],
+    "hotel_area": "越城解放北路或鲁迅故里周边",
+    "lunch": "绍兴汤面 / 梅干菜烧饼",
+    "dinner": "绍兴家常菜 / 醉鸡",
+    "sources": [
+      {
+        "id": "sx-src-museum",
+        "title": "浙江省政府英文网 · 绍兴博物馆",
+        "url": "https://www.ezhejiang.gov.cn/shaoxing/2025-02/05/c_1068656.htm"
+      },
+      {
+        "id": "sx-src-scenic",
+        "title": "文化和旅游部 · 鲁迅故里与沈园景区",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=34887"
+      },
+      {
+        "id": "sx-src-old",
+        "title": "绍兴市政府 · 书圣故里历史文化街区保护规划",
+        "url": "https://sxcj.sx.gov.cn/module/download/downfile.jsp?classid=0&filename=50cae5a1a1594894a109e6847dac2c3b.pdf#page=17"
+      }
+    ],
+    "places": [
+      {
+        "id": "sx-guide-museum",
+        "name": "绍兴博物馆",
+        "area": "府山越子城",
+        "description": "以越地历史与馆藏展陈为主，馆内参观适合雨天。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "sx-src-museum"
+        ],
+        "closed_days": [
+          0
+        ],
+        "hours": [
+          540,
+          990
+        ]
+      },
+      {
+        "id": "sx-guide-luxun",
+        "name": "鲁迅故里",
+        "area": "越城鲁迅中路",
+        "description": "游三味书屋和故里一带，关注分时预约与各展点公告。",
+        "tags": [
+          "文化",
+          "户外",
+          "历史",
+          "经典"
+        ],
+        "minutes": 105,
+        "ticket": 0,
+        "sources": [
+          "sx-src-scenic"
+        ]
+      },
+      {
+        "id": "sx-guide-shen",
+        "name": "沈园日间园林",
+        "area": "越城鲁迅中路",
+        "description": "走园林短线，夜间演出、讲解和特殊活动另计。",
+        "tags": [
+          "户外",
+          "文化",
+          "摄影",
+          "休闲"
+        ],
+        "minutes": 75,
+        "ticket": 40,
+        "sources": [
+          "sx-src-scenic"
+        ]
+      },
+      {
+        "id": "sx-guide-shusheng",
+        "name": "书圣故里历史文化街区",
+        "area": "越城蕺山",
+        "description": "沿老街与水巷走一段，部分故居展点视开放安排。",
+        "tags": [
+          "户外",
+          "历史",
+          "文化",
+          "摄影"
+        ],
+        "minutes": 70,
+        "ticket": 0,
+        "sources": [
+          "sx-src-old"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "合肥",
+    "aliases": [
+      "hefei"
+    ],
+    "summary": "看徽派文物和庐州旧迹，再到老城公园走一走。",
+    "tags": [
+      "人文历史",
+      "自然风光",
+      "休闲"
+    ],
+    "hotel_area": "大东门或四牌楼地铁沿线",
+    "lunch": "合肥小吃 / 牛肉面",
+    "dinner": "徽菜家常馆 / 徽州小炒",
+    "sources": [
+      {
+        "id": "hf-src-museum",
+        "title": "安徽博物院 · 馆藏与参观资讯",
+        "url": "https://www.ahm.cn/"
+      },
+      {
+        "id": "hf-src-museum-hours",
+        "title": "文化和旅游部 · 安徽博物院场馆开放信息",
+        "url": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/ah/202509/t20250910_962123.html"
+      },
+      {
+        "id": "hf-src-city",
+        "title": "合肥市纪委监委 · 包公园与老城古迹",
+        "url": "https://www.hfsjw.gov.cn/content/article/17831549"
+      },
+      {
+        "id": "hf-src-route",
+        "title": "中国南方航空 · 合肥旅游指南",
+        "url": "https://www.csair.com/h5/cn/tourism_strategy/guonei_lvyougonglve/Hefei2/1cfcp2g68704l.shtml"
+      },
+      {
+        "id": "hf-src-li-home",
+        "title": "李鸿章故居陈列馆 · 参观指南",
+        "url": "https://lihongzhang.org.cn/cgzn/"
+      }
+    ],
+    "places": [
+      {
+        "id": "hf-guide-museum",
+        "name": "安徽博物院蜀山馆",
+        "area": "政务文化新区",
+        "description": "选择安徽历史或徽派建筑主题展，核对参观预约安排。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 105,
+        "ticket": 0,
+        "sources": [
+          "hf-src-museum",
+          "hf-src-museum-hours"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "hf-guide-xiaoyao",
+        "name": "逍遥津公园",
+        "area": "庐阳老城",
+        "description": "沿园内公共水岸选择短线，游乐设施另计。",
+        "tags": [
+          "户外",
+          "自然",
+          "休闲",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 80,
+        "ticket": 0,
+        "sources": [
+          "hf-src-city",
+          "hf-src-route"
+        ]
+      },
+      {
+        "id": "hf-guide-baogong",
+        "name": "包公园外围步道",
+        "area": "包河旧城",
+        "description": "沿包河岸边看园区外景，祠、墓、清风阁等收费设施另核。",
+        "tags": [
+          "户外",
+          "历史",
+          "摄影",
+          "休闲"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "hf-src-city",
+          "hf-src-route"
+        ]
+      },
+      {
+        "id": "hf-guide-li-home",
+        "name": "李鸿章故居陈列馆",
+        "area": "庐阳老城",
+        "description": "参观故居院落及陈列，提前核对实名预约和临展安排。",
+        "tags": [
+          "室内",
+          "历史",
+          "文化"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "hf-src-li-home"
+        ],
+        "closed_days": [
+          0
+        ],
+        "hours": [
+          540,
+          1020
+        ]
+      }
+    ]
+  }
+]

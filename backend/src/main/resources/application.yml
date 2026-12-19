@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: travel-api
+  datasource:
+    url: jdbc:h2:file:./data/travel-api
+    username: sa
+    password: ""
+  sql:
+    init:
+      mode: always
+  jackson:
+    default-property-inclusion: non_null
+    deserialization:
+      accept-float-as-int: false
+
+server:
+  address: 127.0.0.1
+  port: 8080
+  compression:
+    enabled: true
+
+travel:
+  agent-url: ${TRAVEL_AGENT_URL:http://127.0.0.1:8000}
+  pdf-font: ${TRAVEL_PDF_FONT:}

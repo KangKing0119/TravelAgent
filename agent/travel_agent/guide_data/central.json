@@ -1,0 +1,782 @@
+[
+  {
+    "name": "武汉",
+    "aliases": [
+      "wuhan",
+      "江城"
+    ],
+    "summary": "在武昌看江城文脉，在东湖和汉口街巷放慢脚步。",
+    "tags": [
+      "江湖风光",
+      "人文历史",
+      "城市漫步"
+    ],
+    "hotel_area": "武昌中南路或汉口循礼门地铁沿线",
+    "lunch": "热干面 / 三鲜豆皮",
+    "dinner": "湖北家常菜 / 排骨藕汤",
+    "sources": [
+      {
+        "id": "wuhan-tower-guide",
+        "title": "武汉市发展改革委 · 政府定价景区票价清单",
+        "url": "https://fgw.wuhan.gov.cn/zfxxgk/zfxxgk_4/sysf/202604/P020260518549310243435.pdf"
+      },
+      {
+        "id": "wuhan-museum-guide",
+        "title": "湖北省博物馆 · 预约须知",
+        "url": "https://www.hbww.org.cn/yyxz/p/9085.html"
+      },
+      {
+        "id": "wuhan-lake-guide",
+        "title": "武汉市人民政府 · 东湖绿道",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202406/t20240625_2420075.shtml"
+      },
+      {
+        "id": "wuhan-street-guide",
+        "title": "武汉市文化和旅游局 · 江汉路步行街",
+        "url": "https://wlj.wuhan.gov.cn/whly/yhwh/202308/P020230802546986231620.pdf#page=15"
+      }
+    ],
+    "places": [
+      {
+        "id": "wuhan-tower",
+        "name": "黄鹤楼景区",
+        "area": "武昌古城",
+        "description": "走访蛇山楼阁和园区，预留上下楼与入园时间。",
+        "tags": [
+          "历史",
+          "文化",
+          "户外",
+          "经典"
+        ],
+        "minutes": 115,
+        "ticket": 70,
+        "sources": [
+          "wuhan-tower-guide"
+        ]
+      },
+      {
+        "id": "wuhan-museum",
+        "name": "湖北省博物馆",
+        "area": "东湖与省博片区",
+        "description": "选择曾侯乙等常设展览，出发前核对实名预约与入馆安排。",
+        "tags": [
+          "历史",
+          "文化",
+          "室内",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 125,
+        "ticket": 0,
+        "sources": [
+          "wuhan-museum-guide"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "wuhan-lake",
+        "name": "东湖绿道湖滨段",
+        "area": "东湖与省博片区",
+        "description": "选一段湖滨绿道步行，看湖面和城市远景，骑行另计。",
+        "tags": [
+          "自然",
+          "户外",
+          "摄影",
+          "休闲"
+        ],
+        "minutes": 100,
+        "ticket": 0,
+        "sources": [
+          "wuhan-lake-guide"
+        ]
+      },
+      {
+        "id": "wuhan-street",
+        "name": "江汉路步行街",
+        "area": "汉口老城",
+        "description": "沿步行街看街道建筑和商铺，便于就近用餐休息。",
+        "tags": [
+          "文化",
+          "户外",
+          "美食",
+          "休闲"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "wuhan-street-guide"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "长沙",
+    "aliases": [
+      "changsha",
+      "星城"
+    ],
+    "summary": "从湘江走到岳麓山，再到展馆和老街看湖湘日常。",
+    "tags": [
+      "城市漫步",
+      "湖湘文化",
+      "美食"
+    ],
+    "hotel_area": "五一广场或溁湾镇地铁沿线",
+    "lunch": "长沙米粉 / 臭豆腐",
+    "dinner": "湘菜小馆 / 剁椒鱼头",
+    "sources": [
+      {
+        "id": "changsha-mountain-guide",
+        "title": "湖南省交通运输厅 · 长沙景点线路",
+        "url": "https://jtt.hunan.gov.cn/jtt/xxgk/gzdt/szdt1/202408/t20240814_33431383.html"
+      },
+      {
+        "id": "changsha-island-guide",
+        "title": "湖南省人民政府 · 橘子洲风景区",
+        "url": "https://hunan.gov.cn/hnszf/c101474/202108/t20210827_20403826.html"
+      },
+      {
+        "id": "changsha-museum-guide",
+        "title": "湖南博物院 · 参观预约",
+        "url": "https://yuyues.hnmuseum.com/w/home"
+      },
+      {
+        "id": "changsha-street-guide",
+        "title": "湖南省文化和旅游厅 · 太平老街",
+        "url": "https://whhlyt.hunan.gov.cn/news/mtjj/202204/t20220412_22733797.html"
+      }
+    ],
+    "places": [
+      {
+        "id": "changsha-mountain",
+        "name": "岳麓山景区公共步道",
+        "area": "岳麓山片区",
+        "description": "在东门至爱晚亭一带选择短线，缆车、观光车和书院另计。",
+        "tags": [
+          "自然",
+          "历史",
+          "户外",
+          "经典"
+        ],
+        "minutes": 120,
+        "ticket": 0,
+        "sources": [
+          "changsha-mountain-guide"
+        ]
+      },
+      {
+        "id": "changsha-island",
+        "name": "橘子洲风景区",
+        "area": "湘江与橘子洲",
+        "description": "沿洲上步道看湘江两岸，步行距离较长，观光车另计。",
+        "tags": [
+          "自然",
+          "户外",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 100,
+        "ticket": 0,
+        "sources": [
+          "changsha-island-guide"
+        ]
+      },
+      {
+        "id": "changsha-museum",
+        "name": "湖南博物院",
+        "area": "开福区省博片区",
+        "description": "按兴趣查看马王堆汉墓陈列或湖南历史展，提前预约并核对入场规则。",
+        "tags": [
+          "历史",
+          "文化",
+          "室内",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 135,
+        "ticket": 0,
+        "sources": [
+          "changsha-museum-guide",
+          "changsha-mountain-guide"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "changsha-street",
+        "name": "太平老街",
+        "area": "五一广场与老城",
+        "description": "在老街看传统街巷的尺度和门面，周边留时间尝小吃。",
+        "tags": [
+          "文化",
+          "户外",
+          "美食",
+          "休闲"
+        ],
+        "minutes": 70,
+        "ticket": 0,
+        "sources": [
+          "changsha-street-guide"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "烟台",
+    "aliases": [
+      "yantai",
+      "芝罘"
+    ],
+    "summary": "在芝罘沿海散步，从山海灯塔走进老城街巷。",
+    "tags": [
+      "海滨",
+      "城市历史",
+      "城市漫步"
+    ],
+    "hotel_area": "芝罘区烟台站或朝阳街周边",
+    "lunch": "鲜鱼水饺 / 鲁菜小馆",
+    "dinner": "鲅鱼水饺 / 海鲜家常菜",
+    "sources": [
+      {
+        "id": "yantai-scenic-guide",
+        "title": "烟台市文化和旅游局 · A级旅游景区名录",
+        "url": "https://whlyj.yantai.gov.cn/art/2025/7/25/art_42223_2904418.html"
+      },
+      {
+        "id": "yantai-city-guide",
+        "title": "烟台市文化和旅游局 · 所城里街区",
+        "url": "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_bc76c53b606143c985396e5808ffecd9.html"
+      },
+      {
+        "id": "yantai-wine-guide",
+        "title": "烟台市人民政府 · 葡萄酒主题游线",
+        "url": "https://www.yantai.gov.cn/art/2025/7/7/art_43277_3275857.html"
+      }
+    ],
+    "places": [
+      {
+        "id": "yantai-hill",
+        "name": "烟台山景区",
+        "area": "芝罘老港",
+        "description": "沿坡道看灯塔和近代建筑外观，登塔、展馆和活动票务另行核对。",
+        "tags": [
+          "历史",
+          "户外",
+          "海边",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 95,
+        "ticket": 0,
+        "sources": [
+          "yantai-scenic-guide"
+        ]
+      },
+      {
+        "id": "yantai-city",
+        "name": "所城里历史文化街区",
+        "area": "芝罘老城",
+        "description": "慢走老城公共街巷，看看院落和商业空间，演出另计。",
+        "tags": [
+          "文化",
+          "户外",
+          "美食",
+          "休闲"
+        ],
+        "minutes": 70,
+        "ticket": 0,
+        "sources": [
+          "yantai-city-guide"
+        ]
+      },
+      {
+        "id": "yantai-wine",
+        "name": "张裕酒文化博物馆",
+        "area": "芝罘老港",
+        "description": "通过展陈和地下酒窖了解烟台酿酒史，按门票一项估算。",
+        "tags": [
+          "历史",
+          "文化",
+          "室内"
+        ],
+        "minutes": 90,
+        "ticket": 80,
+        "sources": [
+          "yantai-wine-guide",
+          "yantai-scenic-guide"
+        ]
+      },
+      {
+        "id": "yantai-fort",
+        "name": "东炮台景区",
+        "area": "芝罘滨海",
+        "description": "以海滨步道和炮台遗址为主，核对天气和局部区域开放。",
+        "tags": [
+          "历史",
+          "自然",
+          "户外",
+          "海边"
+        ],
+        "minutes": 80,
+        "ticket": 0,
+        "sources": [
+          "yantai-scenic-guide"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "临沂",
+    "aliases": [
+      "linyi",
+      "琅琊"
+    ],
+    "summary": "在书圣故里看墨迹和竹简，留一段时间给沂河。",
+    "tags": [
+      "书法",
+      "城市历史",
+      "滨河"
+    ],
+    "hotel_area": "兰山区人民广场或沂河两岸城区",
+    "lunch": "沂蒙煎饼 / 糁汤",
+    "dinner": "临沂炒鸡 / 沂蒙家常菜",
+    "sources": [
+      {
+        "id": "linyi-route-guide",
+        "title": "临沂市文化和旅游局 · 琅琊文化旅游线路",
+        "url": "https://wgxj.linyi.gov.cn/info/1003/48536.htm"
+      },
+      {
+        "id": "linyi-venue-guide",
+        "title": "临沂市文化和旅游局 · 市直场馆开放公示",
+        "url": "https://wgxj.linyi.gov.cn/info/1321/46039.htm"
+      },
+      {
+        "id": "linyi-bamboo-guide",
+        "title": "临沂市文化和旅游局 · 银雀山竹简馆",
+        "url": "https://wgxj.linyi.gov.cn/info/1005/45341.htm"
+      },
+      {
+        "id": "linyi-river-guide",
+        "title": "临沂市人民政府 · 沂河两岸漫游",
+        "url": "https://www.linyi.gov.cn/info/3490/372741.htm"
+      }
+    ],
+    "places": [
+      {
+        "id": "linyi-wang",
+        "name": "王羲之故居",
+        "area": "兰山老城",
+        "description": "通过院落和碑刻了解书法文化，出发前核对场馆开放。",
+        "tags": [
+          "历史",
+          "文化",
+          "户外",
+          "经典"
+        ],
+        "minutes": 85,
+        "ticket": 20,
+        "sources": [
+          "linyi-route-guide",
+          "linyi-venue-guide"
+        ]
+      },
+      {
+        "id": "linyi-bamboo",
+        "name": "银雀山汉墓竹简博物馆",
+        "area": "兰山老城",
+        "description": "留一段室内时间看竹简与汉墓考古展陈，提前核对预约。",
+        "tags": [
+          "历史",
+          "文化",
+          "室内",
+          "经典"
+        ],
+        "minutes": 90,
+        "ticket": 0,
+        "sources": [
+          "linyi-bamboo-guide",
+          "linyi-route-guide"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "linyi-city-museum",
+        "name": "临沂市博物馆",
+        "area": "北城新区",
+        "description": "选择临沂历史文化相关展览，参观前核对展厅开放与预约。",
+        "tags": [
+          "历史",
+          "文化",
+          "室内",
+          "亲子"
+        ],
+        "minutes": 105,
+        "ticket": 0,
+        "sources": [
+          "linyi-venue-guide",
+          "linyi-route-guide"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "linyi-river",
+        "name": "沂河城区滨水步道",
+        "area": "沂河滨水",
+        "description": "挑一段开阔的城市河岸步道散步，按照体力原路折返。",
+        "tags": [
+          "自然",
+          "户外",
+          "休闲",
+          "摄影"
+        ],
+        "minutes": 65,
+        "ticket": 0,
+        "sources": [
+          "linyi-river-guide"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "保定",
+    "aliases": [
+      "baoding"
+    ],
+    "summary": "在莲池老城串起清代衙署、古园林和历史街巷。",
+    "tags": [
+      "古建",
+      "历史",
+      "城市漫步"
+    ],
+    "hotel_area": "莲池区裕华路或保定站东广场周边",
+    "lunch": "驴肉火烧 / 罩饼",
+    "dinner": "保定家常菜 / 牛肉罩饼",
+    "sources": [
+      {
+        "id": "baoding-old-guide",
+        "title": "保定市人民政府 · 老城文博与西大街",
+        "url": "https://www.baoding.gov.cn/contentForOld-381-540294.html"
+      },
+      {
+        "id": "baoding-governor-guide",
+        "title": "河北省文物局 · 直隶总督署博物馆",
+        "url": "https://wenwu.hebei.gov.cn/system/2023/09/27/030253941.shtml"
+      },
+      {
+        "id": "baoding-sites-guide",
+        "title": "保定市外事办公室 · 代表性旅游景区名录",
+        "url": "https://wsb.baoding.gov.cn/attachment/20241122101318490.pdf#page=7"
+      },
+      {
+        "id": "baoding-history-guide",
+        "title": "河北省文化和旅游厅 · 保定老城历史街区",
+        "url": "https://whly.hebei.gov.cn/c/2024-04-28/576336.html"
+      }
+    ],
+    "places": [
+      {
+        "id": "baoding-governor",
+        "name": "直隶总督署博物馆",
+        "area": "莲池老城",
+        "description": "在清代衙署建筑群中看公堂、院落和文史展陈，核对入馆公告。",
+        "tags": [
+          "历史",
+          "文化",
+          "室内",
+          "经典"
+        ],
+        "minutes": 100,
+        "ticket": 35,
+        "sources": [
+          "baoding-governor-guide",
+          "baoding-old-guide"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "baoding-lotus",
+        "name": "古莲花池",
+        "area": "莲池老城",
+        "description": "走访古典园林和书院遗迹，按当天开放的游线游览。",
+        "tags": [
+          "历史",
+          "文化",
+          "户外",
+          "摄影"
+        ],
+        "minutes": 80,
+        "ticket": 30,
+        "sources": [
+          "baoding-sites-guide",
+          "baoding-old-guide"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "baoding-west",
+        "name": "西大街历史文化街区",
+        "area": "莲池老城",
+        "description": "沿老街看街巷与沿街建筑，就近安排用餐和休息。",
+        "tags": [
+          "文化",
+          "户外",
+          "美食",
+          "休闲"
+        ],
+        "minutes": 65,
+        "ticket": 0,
+        "sources": [
+          "baoding-history-guide",
+          "baoding-old-guide"
+        ]
+      },
+      {
+        "id": "baoding-huai",
+        "name": "淮军公所博物馆",
+        "area": "莲池老城",
+        "description": "看公所院落和古戏楼，展演等专项活动另行核对。",
+        "tags": [
+          "历史",
+          "文化",
+          "室内"
+        ],
+        "minutes": 85,
+        "ticket": 25,
+        "sources": [
+          "baoding-sites-guide",
+          "baoding-old-guide"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "洛阳",
+    "aliases": [
+      "luoyang",
+      "洛邑"
+    ],
+    "summary": "沿洛河看古都遗址、石刻与博物馆，兼顾老城散步。",
+    "tags": [
+      "古都",
+      "历史",
+      "博物馆"
+    ],
+    "hotel_area": "应天门或周王城广场地铁沿线",
+    "lunch": "洛阳水席简餐 / 牛肉汤",
+    "dinner": "洛阳家常菜 / 不翻汤",
+    "sources": [
+      {
+        "id": "luoyang-route-guide",
+        "title": "洛阳市人民政府 · 城市文旅游线",
+        "url": "https://www.ly.gov.cn/2026/03-31/1051490.html"
+      },
+      {
+        "id": "luoyang-museum-guide",
+        "title": "洛阳博物馆 · 展陈与参观",
+        "url": "https://lymuseum.cn/"
+      },
+      {
+        "id": "luoyang-city-guide",
+        "title": "洛阳市人民政府 · 旅游资源",
+        "url": "https://www.ly.gov.cn/mlly/"
+      }
+    ],
+    "places": [
+      {
+        "id": "luoyang-longmen",
+        "name": "龙门石窟",
+        "area": "龙门与伊河",
+        "description": "沿伊河选取石窟主要游段，注意步道和台阶，交通接驳另计。",
+        "tags": [
+          "历史",
+          "文化",
+          "户外",
+          "摄影",
+          "经典"
+        ],
+        "minutes": 150,
+        "ticket": 90,
+        "sources": [
+          "luoyang-route-guide",
+          "luoyang-city-guide"
+        ]
+      },
+      {
+        "id": "luoyang-museum",
+        "name": "洛阳博物馆",
+        "area": "洛龙文博片区",
+        "description": "选择河洛文明或唐代洛阳展陈，热门时段提前核对预约。",
+        "tags": [
+          "历史",
+          "文化",
+          "室内",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 120,
+        "ticket": 0,
+        "sources": [
+          "luoyang-museum-guide",
+          "luoyang-route-guide"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "luoyang-gate",
+        "name": "应天门外观",
+        "area": "隋唐都城片区",
+        "description": "从周边公共区域观赏城门外观，登楼、馆内展览和夜场另计。",
+        "tags": [
+          "历史",
+          "文化",
+          "户外",
+          "摄影"
+        ],
+        "minutes": 60,
+        "ticket": 0,
+        "sources": [
+          "luoyang-route-guide"
+        ]
+      },
+      {
+        "id": "luoyang-park",
+        "name": "王城公园",
+        "area": "周王城片区",
+        "description": "沿公园主游路散步，赏花节及园内另收费项目按公告核对。",
+        "tags": [
+          "自然",
+          "户外",
+          "亲子",
+          "休闲"
+        ],
+        "minutes": 85,
+        "ticket": 0,
+        "sources": [
+          "luoyang-route-guide"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "潍坊",
+    "aliases": [
+      "weifang",
+      "鸢都"
+    ],
+    "summary": "从风筝和古园林认识潍坊，再到白浪河边散步。",
+    "tags": [
+      "民俗",
+      "园林",
+      "城市漫步"
+    ],
+    "hotel_area": "潍城区十笏园或奎文区市博物馆周边",
+    "lunch": "朝天锅 / 肉火烧",
+    "dinner": "潍坊家常菜 / 鸡鸭和乐",
+    "sources": [
+      {
+        "id": "weifang-museum-guide",
+        "title": "山东宣传网 · 潍坊文博游览指南",
+        "url": "https://www.sdxc.gov.cn/sy/xcdt/202503/t20250323_15695131.htm"
+      },
+      {
+        "id": "weifang-scenic-guide",
+        "title": "潍坊市文旅局 · 文博场馆与景区点位",
+        "url": "https://news.iqilu.com/shandong/shandonggedi/20260817/5936667.shtml"
+      }
+    ],
+    "places": [
+      {
+        "id": "weifang-kites",
+        "name": "潍坊风筝博物馆",
+        "area": "奎文区风筝广场周边",
+        "description": "留时间看风筝制作与各地风筝样式，手工活动按现场安排。",
+        "tags": [
+          "文化",
+          "室内",
+          "亲子",
+          "经典"
+        ],
+        "minutes": 85,
+        "ticket": 0,
+        "sources": [
+          "weifang-museum-guide",
+          "weifang-scenic-guide"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "weifang-museum",
+        "name": "潍坊市博物馆",
+        "area": "市博物馆片区",
+        "description": "浏览潍坊城市历史和地方文物主题展陈，核对入馆安排。",
+        "tags": [
+          "历史",
+          "文化",
+          "室内",
+          "亲子"
+        ],
+        "minutes": 105,
+        "ticket": 0,
+        "sources": [
+          "weifang-museum-guide",
+          "weifang-scenic-guide"
+        ],
+        "closed_days": [
+          0
+        ]
+      },
+      {
+        "id": "weifang-shihuyuan",
+        "name": "十笏园文化街区",
+        "area": "潍城老城",
+        "description": "走逛历史街区的公共空间，园林场馆与展演另计。",
+        "tags": [
+          "历史",
+          "文化",
+          "户外",
+          "美食",
+          "经典"
+        ],
+        "minutes": 75,
+        "ticket": 0,
+        "sources": [
+          "weifang-museum-guide",
+          "weifang-scenic-guide"
+        ]
+      },
+      {
+        "id": "weifang-wetland",
+        "name": "白浪绿洲湿地公园",
+        "area": "白浪河湿地片区",
+        "description": "从开放段选择一条湿地短线散步，核对天气与季节开放范围。",
+        "tags": [
+          "自然",
+          "户外",
+          "摄影",
+          "休闲"
+        ],
+        "minutes": 100,
+        "ticket": 0,
+        "sources": [
+          "weifang-scenic-guide"
+        ]
+      }
+    ]
+  }
+]

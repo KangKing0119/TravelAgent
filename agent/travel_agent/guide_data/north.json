@@ -1,0 +1,245 @@
+[
+  {
+    "name": "北京",
+    "aliases": ["beijing"],
+    "summary": "从紫禁城、中轴线古建到昆明湖，看北京的宫苑与历史。",
+    "tags": ["人文历史","经典","自然风光"],
+    "hotel_area": "东单或崇文门地铁沿线",
+    "lunch": "老北京炸酱面 / 京味家常菜",
+    "dinner": "京味菜 / 铜锅涮肉",
+    "sources": [
+      {"id":"beijing-palace-info","title":"故宫博物院 · 在线订票","url":"https://www.dpm.org.cn/subject_booking/"},
+      {"id":"beijing-national-info","title":"中国国家博物馆 · 参观服务","url":"https://www.chnmuseum.cn/cg/"},
+      {"id":"beijing-temple-info","title":"北京市人民政府 · 天坛联票参观范围","url":"https://english.beijing.gov.cn/12345hotline/faqs/all/202611/t20261125_4957922.html"},
+      {"id":"beijing-summer-info","title":"北京市园林绿化局 · 颐和园及门票","url":"https://yllhj.beijing.gov.cn/ztxx/kpjd/202312/t20231222_3508035.shtml"}
+    ],
+    "places": [
+      {"id":"beijing-palace","name":"故宫博物院","area":"东城区中轴线","description":"以午门至神武门的中轴线为主，穿过宫殿庭院了解明清宫城。请提前核对预约与节假日开放安排。","tags":["经典","人文历史","户外","拍照"],"minutes":120,"ticket":60,"sources":["beijing-palace-info"],"closed_days":[0]},
+      {"id":"beijing-national","name":"中国国家博物馆","area":"东城区中轴线","description":"在室内陈列中选择一至两个主题，结合器物与图文了解中国历史。通常需通过官方渠道预约。","tags":["经典","人文历史","室内","博物馆"],"minutes":120,"ticket":0,"sources":["beijing-national-info"],"closed_days":[0]},
+      {"id":"beijing-temple-heaven","name":"天坛公园","area":"东城区天坛","description":"沿古柏和祭祀建筑步行寻访北京中轴线南段。预算按联票预留，园中景点的开放安排单独核实。","tags":["经典","人文历史","户外","拍照"],"minutes":105,"ticket":34,"sources":["beijing-temple-info"]},
+      {"id":"beijing-summer-palace","name":"颐和园","area":"海淀区颐和园","description":"以昆明湖岸、长廊与万寿山山脚为主安排轻量步行。费用按公园门票估算，园中园另计。","tags":["经典","自然风光","户外","拍照"],"minutes":120,"ticket":30,"sources":["beijing-summer-info"]}
+    ]
+  },
+  {
+    "name": "天津",
+    "aliases": ["tianjin"],
+    "summary": "在海河两岸看洋楼街巷、津派市井与城市文博。",
+    "tags": ["人文历史","美食","拍照"],
+    "hotel_area": "和平路或营口道地铁沿线",
+    "lunch": "煎饼果子 / 天津小吃",
+    "dinner": "津味家常菜 / 锅巴菜",
+    "sources": [
+      {"id":"tianjin-museum-info","title":"天津博物馆 · 场馆指南","url":"https://tjbwg.cn/cn/Index.aspx"},
+      {"id":"tianjin-districts-info","title":"天津市人民政府 · 天津历史文化街区","url":"https://www.tj.gov.cn/zwgk/szfwj/tjsrmzfbgt/202005/t20200519_2370567.html"}
+    ],
+    "places": [
+      {"id":"tianjin-museum","name":"天津博物馆","area":"河西区文化中心","description":"选择馆内历史文物或工艺陈列，了解天津地方史。常设展费用按免费估算，临展规则以馆方为准。","tags":["经典","人文历史","室内","博物馆"],"minutes":100,"ticket":0,"sources":["tianjin-museum-info"],"closed_days":[0]},
+      {"id":"tianjin-avenues","name":"五大道文化旅游区","area":"和平区五大道","description":"从民园广场周边步行逛洋楼街巷，以公共街道与建筑外观为主。","tags":["经典","人文历史","户外","拍照"],"minutes":90,"ticket":0,"sources":["tianjin-districts-info"]},
+      {"id":"tianjin-ancient-street","name":"天津古文化街","area":"南开区古文化街","description":"沿古文化街主街认识天津传统工艺与市井商业，逛公共街巷。","tags":["经典","人文历史","户外","美食"],"minutes":75,"ticket":0,"sources":["tianjin-districts-info"]},
+      {"id":"tianjin-italian-quarter","name":"天津意式风情区","area":"河北区意式风情区","description":"从马可波罗广场附近欣赏近代街区的建筑立面，安排短距离散步和拍照。","tags":["经典","人文历史","户外","拍照"],"minutes":60,"ticket":0,"sources":["tianjin-districts-info"]}
+    ]
+  },
+  {
+    "name": "西安",
+    "aliases": ["xian"],
+    "summary": "从古城墙走到曲江，串起关中古都的博物馆和唐风街区。",
+    "tags": ["人文历史","经典","美食"],
+    "hotel_area": "钟楼或南门地铁沿线",
+    "lunch": "肉夹馍 / 凉皮",
+    "dinner": "油泼面 / 陕西家常菜",
+    "sources": [
+      {"id":"xian-museum-info","title":"陕西历史博物馆 · 参观与票务","url":"https://www.sxhm.com/guide/ticket/"},
+      {"id":"xian-wall-info","title":"西安曲江新区管委会 · 城墙景区票价","url":"https://qjxq.xa.gov.cn/zwgk/ndzdxxgk/jytabl/1958091978013503489.html"},
+      {"id":"xian-qujiang-info","title":"西安市人民政府 · 大雁塔与大唐不夜城游览点位","url":"https://www.xa.gov.cn/ztzl/ztzl/lzledc/ywdc/2104406003366875138.html"}
+    ],
+    "places": [
+      {"id":"xian-museum","name":"陕西历史博物馆（本馆）","area":"雁塔区小寨","description":"安排一至两个常设展区了解关中文物与古都历史，注意预约选择小寨本馆，收费专题单独核实。","tags":["经典","人文历史","室内","博物馆"],"minutes":120,"ticket":0,"sources":["xian-museum-info"],"closed_days":[0]},
+      {"id":"xian-wall","name":"西安城墙（永宁门段）","area":"碑林区南门","description":"由永宁门登城，走一小段墙顶并原路折返，看城门和老城区街廓。","tags":["经典","人文历史","户外","拍照"],"minutes":90,"ticket":54,"sources":["xian-wall-info"]},
+      {"id":"xian-pagoda-square","name":"大雁塔北广场","area":"雁塔区曲江","description":"在公共广场看大雁塔外观和轴线景观，按广场散步安排。","tags":["经典","人文历史","户外","拍照"],"minutes":55,"ticket":0,"sources":["xian-qujiang-info"]},
+      {"id":"xian-datang","name":"大唐不夜城","area":"雁塔区曲江","description":"漫步唐风主题步行街，看街区雕塑和建筑布景。演艺、照明与客流管控以现场公告为准。","tags":["经典","户外","拍照","美食"],"minutes":75,"ticket":0,"sources":["xian-qujiang-info"]}
+    ]
+  },
+  {
+    "name": "郑州",
+    "aliases": ["zhengzhou"],
+    "summary": "以中原文博和二七老城为主，穿插公园休憩。",
+    "tags": ["人文历史","经典","亲子"],
+    "hotel_area": "二七广场或紫荆山地铁沿线",
+    "lunch": "河南烩面 / 胡辣汤",
+    "dinner": "豫菜家常菜 / 水煎包",
+    "sources": [
+      {"id":"zhengzhou-henan-info","title":"河南博物院 · 公共服务及参观信息","url":"https://www.chnmus.net/ch/service/index.html?active=2"},
+      {"id":"zhengzhou-city-museum-info","title":"郑州市中原区 · 郑州博物馆文翰街馆免费开放信息","url":"https://zy.jiceng.zhengzhou.gov.cn/020007/9510228.jhtml"},
+      {"id":"zhengzhou-tower-info","title":"郑州市人民政府 · 郑州二七纪念塔","url":"https://www.zhengzhou.gov.cn/view23/6474468.jhtml"},
+      {"id":"zhengzhou-park-info","title":"郑州市人民政府 · 人民公园","url":"https://www.zhengzhou.gov.cn/view44/6444839.jhtml"}
+    ],
+    "places": [
+      {"id":"zhengzhou-henan-museum","name":"河南博物院","area":"金水区农业路","description":"优先选中原文明基本陈列，从陶器、青铜与古都线索了解河南历史。按免费常设展估算并留意预约。","tags":["经典","人文历史","室内","博物馆","亲子"],"minutes":120,"ticket":0,"sources":["zhengzhou-henan-info"],"closed_days":[0]},
+      {"id":"zhengzhou-city-museum","name":"郑州博物馆（文翰街馆）","area":"中原区文翰街","description":"走访郑州市民公共文化服务区的博物馆，按兴趣选择城市历史和考古展览。","tags":["人文历史","室内","博物馆","亲子"],"minutes":100,"ticket":0,"sources":["zhengzhou-city-museum-info"],"closed_days":[1]},
+      {"id":"zhengzhou-erqi-tower","name":"郑州二七纪念塔","area":"二七区二七广场","description":"在双塔形建筑内了解京汉铁路工人运动和二七纪念历史，注意入馆查验与楼梯。","tags":["经典","人文历史","室内","博物馆"],"minutes":65,"ticket":0,"sources":["zhengzhou-tower-info"],"closed_days":[0]},
+      {"id":"zhengzhou-peoples-park","name":"郑州人民公园","area":"二七区二七广场","description":"沿湖边或花木园区走一小圈。花期以当季天气和园方公告为准。","tags":["自然风光","户外","轻松","亲子"],"minutes":60,"ticket":0,"sources":["zhengzhou-park-info"]}
+    ]
+  },
+  {
+    "name": "青岛",
+    "aliases": ["qingdao"],
+    "summary": "串起栈桥、八大关与奥帆海岸，穿插室内文博。",
+    "tags": ["自然风光","拍照","人文历史"],
+    "hotel_area": "青岛站或五四广场地铁沿线",
+    "lunch": "鲅鱼饺子 / 青岛锅贴",
+    "dinner": "家常海鲜 / 海菜凉粉",
+    "sources": [
+      {"id":"qingdao-museum-info","title":"青岛市博物馆 · 参观须知","url":"https://www.qingdaomuseum.cn/visit"},
+      {"id":"qingdao-coast-info","title":"青岛市人民政府 · 青岛滨海旅游线路","url":"https://www.qingdao.gov.cn/zwgk/xxgk/whly/gkml/gzxx/202509/t20250923_10269123.shtml"},
+      {"id":"qingdao-badaguan-info","title":"青岛市崂山区 · 山东半岛经典游线","url":"https://zjdc.qingdao.gov.cn/zjdcmanage/temp/%7B20181129-0934-4583-7232-FA163E82836E%7D/%E5%B4%82%E5%B1%B1%E5%8C%BA%E5%85%A8%E5%9F%9F%E6%97%85%E6%B8%B8%E5%8F%91%E5%B1%95%E8%A7%84%E5%88%92.pdf#page=45"}
+    ],
+    "places": [
+      {"id":"qingdao-museum","name":"青岛市博物馆","area":"崂山区梅岭东路","description":"在室内选择青岛地方历史或者陶瓷陈列，出发前核对展厅活动和入馆信息。","tags":["人文历史","室内","博物馆","亲子"],"minutes":95,"ticket":0,"sources":["qingdao-museum-info"],"closed_days":[0]},
+      {"id":"qingdao-pier","name":"栈桥","area":"市南区火车站海岸","description":"从海滨公共步道看栈桥和回澜阁。遇大浪或限流时，用近岸步道替代登桥。","tags":["经典","自然风光","户外","拍照"],"minutes":55,"ticket":0,"sources":["qingdao-coast-info"]},
+      {"id":"qingdao-badaguan","name":"八大关","area":"市南区汇泉湾","description":"在不同树种的街巷之间走一小圈，欣赏近代别墅外观。个别建筑内部参观另计。","tags":["经典","人文历史","户外","拍照"],"minutes":80,"ticket":0,"sources":["qingdao-badaguan-info"]},
+      {"id":"qingdao-sailing","name":"青岛奥林匹克帆船中心","area":"市南区浮山湾","description":"沿公共岸线看帆船港池和城市天际线，按岸上散步估算，乘船项目另计。","tags":["经典","自然风光","户外","拍照"],"minutes":70,"ticket":0,"sources":["qingdao-coast-info"]}
+    ]
+  },
+  {
+    "name": "济南",
+    "aliases": ["jinan"],
+    "summary": "从泉畔和湖岸走到千佛山，用短步行认识泉城。",
+    "tags": ["自然风光","人文历史","轻松"],
+    "hotel_area": "泉城广场或大明湖附近",
+    "lunch": "把子肉 / 鲁味家常菜",
+    "dinner": "鲁菜 / 甜沫小点",
+    "sources": [
+      {"id":"jinan-springs-info","title":"济南市人民政府 · 天下第一泉景区运营情况","url":"https://www.jinan.gov.cn/col/col118356/art/2026/art_5091525fd2244615b82340ef347bab01.html"},
+      {"id":"jinan-priced-parks-info","title":"济南市发展和改革委员会 · 部分国有景区门票价格","url":"https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/detail?iid=111535_13940"},
+      {"id":"jinan-museum-info","title":"济南市文化和旅游局 · 公共博物馆免费开放信息","url":"https://jnwl.jinan.gov.cn/col97687/art/2025/art_97687_4775968.html"}
+    ],
+    "places": [
+      {"id":"jinan-museum","name":"济南市博物馆","area":"历下区千佛山","description":"在经十一路的市级博物馆参观室内展览，适合与千佛山安排在同一片区。","tags":["人文历史","室内","博物馆","轻松"],"minutes":80,"ticket":0,"sources":["jinan-museum-info"],"closed_days":[0]},
+      {"id":"jinan-daming-lake","name":"大明湖","area":"历下区老城","description":"沿公共湖岸步道看湖面、楼阁与园林，按免费开放区域安排。","tags":["经典","自然风光","户外","轻松"],"minutes":80,"ticket":0,"sources":["jinan-springs-info"]},
+      {"id":"jinan-baotu","name":"趵突泉公园","area":"历下区老城","description":"围绕主泉池与园中泉群安排短距离步行，雨后水位与景观表现以现场为准。","tags":["经典","自然风光","户外","拍照"],"minutes":75,"ticket":40,"sources":["jinan-springs-info","jinan-priced-parks-info"]},
+      {"id":"jinan-qianfoshan","name":"千佛山风景区","area":"历下区千佛山","description":"可只逛山脚一带与林间步道，登高按体力调整。费用按大门票预留。","tags":["自然风光","户外","人文历史","拍照"],"minutes":105,"ticket":30,"sources":["jinan-priced-parks-info"]}
+    ]
+  },
+  {
+    "name": "沈阳",
+    "aliases": ["shenyang"],
+    "summary": "从盛京宫城、清昭陵到中街和省级博物馆。",
+    "tags": ["人文历史","美食","经典"],
+    "hotel_area": "中街或青年大街地铁沿线",
+    "lunch": "东北饺子 / 沈阳鸡架",
+    "dinner": "东北家常菜 / 炖菜",
+    "sources": [
+      {"id":"shenyang-palace-info","title":"沈阳故宫博物院 · 参观信息","url":"https://www.sypm.org.cn/"},
+      {"id":"shenyang-museum-info","title":"辽宁省文化和旅游厅 · 辽宁省博物馆开放与展览","url":"https://whly.ln.gov.cn/whly/mtjj/2026011215584936639/index.shtml"},
+      {"id":"shenyang-districts-info","title":"沈阳市文化和旅游局 · 历史文化旅游点位","url":"https://wlgd.shenyang.gov.cn/rhjsdwlzds/202607/t20260723_5061456.html"},
+      {"id":"shenyang-beiling-info","title":"沈阳市人民政府 · 北陵公园及清昭陵游览信息","url":"https://www.shenyang.gov.cn/zmhd/zxft/202609/t20260930_5097524.html"}
+    ],
+    "places": [
+      {"id":"shenyang-liaoning-museum","name":"辽宁省博物馆","area":"浑南区文化中心","description":"选看书画、古代碑志或辽宁文物专题，按常设展预算。寒暑期及节假日可能调整闭馆安排。","tags":["经典","人文历史","室内","博物馆"],"minutes":110,"ticket":0,"sources":["shenyang-museum-info"],"closed_days":[0]},
+      {"id":"shenyang-palace","name":"沈阳故宫博物院","area":"沈河区方城","description":"沿宫城院落了解清初皇家建筑，可选择大政殿和崇政殿一带为重点。","tags":["经典","人文历史","户外","拍照"],"minutes":105,"ticket":50,"sources":["shenyang-palace-info"],"closed_days":[0]},
+      {"id":"shenyang-beiling","name":"北陵公园（清昭陵）","area":"皇姑区北陵","description":"在陵园外部道路和林间步道散步，按进入清昭陵常规成人参观预留费用。","tags":["经典","人文历史","自然风光","户外"],"minutes":105,"ticket":50,"sources":["shenyang-beiling-info"]},
+      {"id":"shenyang-zhongjie","name":"沈阳中街","area":"沈河区方城","description":"沿中街公共步行区看老城商铺和现代消费街景，可与沈阳故宫同日安排。","tags":["人文历史","户外","美食","轻松"],"minutes":60,"ticket":0,"sources":["shenyang-districts-info"]}
+    ]
+  },
+  {
+    "name": "石家庄",
+    "aliases": ["shijiazhuang"],
+    "summary": "在市区看河北历史，再到正定古城访寺院和城墙。",
+    "tags": ["人文历史","经典","拍照"],
+    "hotel_area": "博物院或北国商城地铁沿线",
+    "lunch": "驴肉火烧 / 缸炉烧饼",
+    "dinner": "河北家常菜 / 正定蒸碗",
+    "sources": [
+      {"id":"shijiazhuang-province-info","title":"河北省文化和旅游厅 · 河北博物院参观信息","url":"https://whly.hebei.gov.cn/c/2024-12-20/579261.html"},
+      {"id":"shijiazhuang-liberation-info","title":"石家庄市人民政府 · 石家庄解放纪念馆开放通知","url":"https://www.sjz.gov.cn/columns/b69e27e8-4d0f-4b31-a67c-06481996d304/202305/05/0cf80d8c-c768-464f-90e7-bed5710f4ff3.html"},
+      {"id":"shijiazhuang-zhengding-info","title":"石家庄市文化广电和旅游局 · 正定古城旅游攻略","url":"https://wglj.sjz.gov.cn/columns/fe0104ee-ad62-4770-b099-5afbc2481b52/202409/06/788d2c39-8847-41a9-888a-3e4bd37ed167.html"},
+      {"id":"shijiazhuang-south-gate-info","title":"石家庄市人民政府 · 正定古城免费开放景区","url":"https://www.sjz.gov.cn/columns/b69e27e8-4d0f-4b31-a67c-06481996d304/202312/04/d6d95d8f-31c9-4bab-98fc-347b8ab58432.html"}
+    ],
+    "places": [
+      {"id":"shijiazhuang-museum","name":"河北博物院","area":"长安区博物院","description":"用一至两个展厅了解河北考古和历史，常设展按免费估算，预约规则请看院方当期公告。","tags":["经典","人文历史","室内","博物馆"],"minutes":115,"ticket":0,"sources":["shijiazhuang-province-info"],"closed_days":[0]},
+      {"id":"shijiazhuang-liberation","name":"石家庄解放纪念馆","area":"桥西区解放广场","description":"在室内图文与实物陈列中阅读城市解放历史，安排短时参观。","tags":["人文历史","室内","博物馆"],"minutes":70,"ticket":0,"sources":["shijiazhuang-liberation-info"],"closed_days":[0]},
+      {"id":"shijiazhuang-south-gate","name":"正定古城南城门","area":"正定县古城","description":"在长乐门和古城墙周边散步，适合拍城楼与古城街道。登城规则以当日公告为准。","tags":["经典","人文历史","户外","拍照"],"minutes":75,"ticket":0,"sources":["shijiazhuang-south-gate-info"]},
+      {"id":"shijiazhuang-temple","name":"隆兴寺","area":"正定县古城","description":"在古寺庭院间看殿阁和宋代建筑，门票按常规成人票估算。","tags":["经典","人文历史","户外","拍照"],"minutes":90,"ticket":50,"sources":["shijiazhuang-zhengding-info"]}
+    ]
+  },
+  {
+    "name": "大连",
+    "aliases": ["dalian"],
+    "summary": "逛星海湾、走滨海路，顺路了解近代港口城市史。",
+    "tags": ["自然风光","拍照","轻松"],
+    "hotel_area": "星海广场或西安路地铁沿线",
+    "lunch": "海鲜饺子 / 大连焖子",
+    "dinner": "家常海鲜 / 海鲜面",
+    "sources": [
+      {"id":"dalian-museum-info","title":"大连博物馆 · 参观指南","url":"https://www.dlmodernmuseum.com/service/"},
+      {"id":"dalian-coast-info","title":"文化和旅游部 · 大连沿海旅游点位","url":"https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/ln/202308/t20230830_946904.html"},
+      {"id":"dalian-fujiazhuang-info","title":"辽宁省人民政府 · 大连傅家庄公园海滨沙滩","url":"https://www.ln.gov.cn/web/ywdt/jrln/tpxw/2026062409140326470/index.shtml"}
+    ],
+    "places": [
+      {"id":"dalian-museum","name":"大连博物馆","area":"沙河口区星海湾","description":"在馆内用近代大连主题展览了解港口和城市发展，出发前核对入馆安排。","tags":["经典","人文历史","室内","博物馆"],"minutes":90,"ticket":0,"sources":["dalian-museum-info"],"closed_days":[0]},
+      {"id":"dalian-xinghai","name":"星海广场","area":"沙河口区星海湾","description":"沿广场南侧看海湾和城市景观，风大时可缩短停留。","tags":["经典","自然风光","户外","拍照"],"minutes":60,"ticket":0,"sources":["dalian-coast-info"]},
+      {"id":"dalian-coastal-road","name":"大连滨海路（星海湾短段）","area":"沙河口区星海湾","description":"选一段开放的海岸步道观海和原路折返，按短段步行估算，避开车行道。","tags":["经典","自然风光","户外","拍照"],"minutes":75,"ticket":0,"sources":["dalian-coast-info"]},
+      {"id":"dalian-fujiazhuang","name":"傅家庄公园","area":"西岗区傅家庄","description":"在海滨公园和沙滩附近步行，主要安排岸上观景，留意风浪和临时管控。","tags":["自然风光","户外","拍照","轻松"],"minutes":70,"ticket":0,"sources":["dalian-fujiazhuang-info"]}
+    ]
+  },
+  {
+    "name": "哈尔滨",
+    "aliases": ["harbin"],
+    "summary": "围绕中央大街、索菲亚广场和松花江岸体验老城。",
+    "tags": ["人文历史","拍照","美食"],
+    "hotel_area": "中央大街或尚志大街地铁沿线",
+    "lunch": "哈尔滨红肠 / 俄式简餐",
+    "dinner": "东北炖菜 / 锅包肉",
+    "sources": [
+      {"id":"harbin-heritage-info","title":"黑龙江省文化和旅游厅 · 哈尔滨老城步行攻略","url":"https://wlt.hlj.gov.cn/wlt/c114254/202310/c00_31674155.shtml"},
+      {"id":"harbin-museum-info","title":"黑龙江省文化和旅游厅 · 东北烈士纪念馆地点与开放信息","url":"https://wlt.hlj.gov.cn/wlt/c114162/202401/c00_31703504.shtml"}
+    ],
+    "places": [
+      {"id":"harbin-memorial","name":"东北烈士纪念馆","area":"南岗区一曼街","description":"在室内历史陈列了解东北抗战与革命历史，留意馆方当日开放和入馆要求。","tags":["人文历史","室内","博物馆"],"minutes":85,"ticket":0,"sources":["harbin-museum-info"],"closed_days":[0]},
+      {"id":"harbin-central-street","name":"中央大街","area":"道里区中央大街","description":"沿石板路看欧式建筑立面与沿街商铺，冰雪季注意路面防滑。","tags":["经典","人文历史","户外","美食","拍照"],"minutes":85,"ticket":0,"sources":["harbin-heritage-info"]},
+      {"id":"harbin-sophia-square","name":"圣索菲亚教堂广场","area":"道里区中央大街","description":"在广场观看砖墙、穹顶等教堂外观。费用按公共区域停留估算，馆内参观另计。","tags":["经典","人文历史","户外","拍照"],"minutes":55,"ticket":0,"sources":["harbin-heritage-info"]},
+      {"id":"harbin-stalin-park","name":"斯大林公园","area":"道里区松花江岸","description":"从防洪纪念塔附近沿松花江岸走一小段，冰雪季以江堤安全步道为主。","tags":["自然风光","户外","拍照","轻松"],"minutes":60,"ticket":0,"sources":["harbin-heritage-info"]}
+    ]
+  },
+  {
+    "name": "长春",
+    "aliases": ["changchun"],
+    "summary": "在林湖和雕塑间走走，也去博物馆了解吉林与长春近代史。",
+    "tags": ["自然风光","人文历史","亲子"],
+    "hotel_area": "人民广场或卫星广场地铁沿线",
+    "lunch": "东北饺子 / 朝鲜族冷面",
+    "dinner": "长春酱肉 / 东北家常菜",
+    "sources": [
+      {"id":"changchun-routes-info","title":"吉林省文化和旅游厅 · 长春区域旅游线路","url":"https://whhlyt.jl.gov.cn/ztzl/jlslyxlhxj/gdxl/zcs/zcs_424332/202507/t20250704_9272968.html"},
+      {"id":"changchun-tickets-info","title":"吉林省人民政府 · 长春部分景区门票信息","url":"https://xxgk.jl.gov.cn/zcbm/fgw_136483/gkml/202308/t20230801_8770940.html"},
+      {"id":"changchun-museum-info","title":"吉林省博物院 · 参观预约","url":"https://www.jlmuseum.cn/"},
+      {"id":"changchun-museum-closure","title":"吉林省文化和旅游厅 · 吉林省博物院开放公告","url":"https://whhlyt.jl.gov.cn/ggfw/hdyg/202108/t20210824_8193421.html"}
+    ],
+    "places": [
+      {"id":"changchun-palace","name":"伪满皇宫博物院","area":"宽城区光复北路","description":"选择遗址建筑和室内主题陈列，了解日本侵占东北与伪满洲国时期的历史。","tags":["经典","人文历史","室内","博物馆"],"minutes":115,"ticket":70,"sources":["changchun-routes-info","changchun-tickets-info"]},
+      {"id":"changchun-jingyuetan","name":"净月潭国家森林公园","area":"净月区净月潭","description":"从入口选一段开放的林间或湖畔步道，按基础门票估算，观光车另计。","tags":["经典","自然风光","户外","轻松"],"minutes":105,"ticket":30,"sources":["changchun-routes-info","changchun-tickets-info"]},
+      {"id":"changchun-sculptures","name":"长春世界雕塑园","area":"南关区卫星广场","description":"以户外雕塑和园路为主；如要进入各专题馆，再查当天展馆票务和开放公告。","tags":["户外","拍照","亲子"],"minutes":80,"ticket":0,"sources":["changchun-routes-info","changchun-tickets-info"]},
+      {"id":"changchun-museum","name":"吉林省博物院","area":"净月区永顺路","description":"任选常设展感受吉林地方史与文物。请核对官方预约和节假日公告。","tags":["经典","人文历史","室内","博物馆"],"minutes":100,"ticket":0,"sources":["changchun-museum-info","changchun-museum-closure"],"closed_days":[0]}
+    ]
+  },
+  {
+    "name": "太原",
+    "aliases": ["taiyuan"],
+    "summary": "沿汾河看三晋文物，再到晋祠古建与老城钟楼街。",
+    "tags": ["人文历史","经典","美食"],
+    "hotel_area": "柳巷或迎泽大街附近",
+    "lunch": "刀削面 / 山西面食",
+    "dinner": "山西家常菜 / 过油肉",
+    "sources": [
+      {"id":"taiyuan-city-routes","title":"文化和旅游部 · 太原精品旅游线路","url":"https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/sx/202505/t20250526_960214.html"},
+      {"id":"taiyuan-province-info","title":"晋城市人民政府 · 山西博物院开放安排","url":"https://www.jcgov.gov.cn/dtxx/sxyw/202507/t20250707_2164415.shtml"},
+      {"id":"taiyuan-jinci-info","title":"山西省卫生健康委员会 · 晋祠古建筑与参观点位","url":"https://wjw.shanxi.gov.cn/xwzx/szyw/202603/t20260302_10069867.shtml"}
+    ],
+    "places": [
+      {"id":"taiyuan-shanxi-museum","name":"山西博物院","area":"万柏林区滨河西路","description":"看三晋历史和青铜等常设陈列，按免费基本展预算，优先确认馆方预约。","tags":["经典","人文历史","室内","博物馆"],"minutes":110,"ticket":0,"sources":["taiyuan-city-routes","taiyuan-province-info"],"closed_days":[0]},
+      {"id":"taiyuan-jinci","name":"晋祠博物馆","area":"晋源区晋祠镇","description":"把圣母殿、鱼沼飞梁和古树作为参观重点，按古建核心区成人票估算。","tags":["经典","人文历史","户外","拍照"],"minutes":115,"ticket":80,"sources":["taiyuan-city-routes","taiyuan-jinci-info"]},
+      {"id":"taiyuan-merchant-museum","name":"晋商博物院","area":"杏花岭区府东街","description":"在督军府旧址了解晋商经营和商贸历史，主要安排室内基本陈列。","tags":["人文历史","室内","博物馆"],"minutes":85,"ticket":0,"sources":["taiyuan-city-routes"],"closed_days":[0]},
+      {"id":"taiyuan-zhonglou-street","name":"钟楼街","area":"迎泽区柳巷","description":"逛公共街区看老城商铺，按步行和拍照安排。小吃与购物各自计费。","tags":["经典","人文历史","户外","美食"],"minutes":65,"ticket":0,"sources":["taiyuan-city-routes"]}
+    ]
+  }
+]

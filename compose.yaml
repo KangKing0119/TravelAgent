@@ -1,0 +1,109 @@
+x-milvus-image: &milvus-image "${TRAVEL_DOCKERHUB_PREFIX:-${TRAVEL_REGISTRY_PREFIX:-}docker.io/}milvusdb/milvus:v3.0.7"
+
+services:
+  # 沿用 Milvus v3.0.7 单机版配置。卷属主没变时跳过递归 chown。
+  milvus-volume-init:
+    image: *milvus-image
+    user: "0:0"
+    network_mode: none
+    read_only: true
+    restart: "no"
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -eu
+        owner="$$(id -u milvus):$$(id -g milvus)"
+        marker="/var/lib/milvus/.milvus-volume-owner-$${owner}"
+        if [ ! -e "$${marker}" ]; then
+          chown -R "$${owner}" /var/lib/milvus
+          touch "$${marker}"
+          chown "$${owner}" "$${marker}"
+        fi
+    volumes:
+      - travel_milvus:/var/lib/milvus
+
+  etcd:
+    image: "${TRAVEL_REGISTRY_PREFIX:-}quay.io/coreos/etcd:v3.5.25"
+    environment:
+      ETCD_AUTO_COMPACTION_MODE: revision
+      ETCD_AUTO_COMPACTION_RETENTION: "1000"
+      ETCD_QUOTA_BACKEND_BYTES: "4294967296"
+      ETCD_SNAPSHOT_COUNT: "50000"
+    command:
+      - etcd
+      - --advertise-client-urls=http://etcd:2379
+      - --listen-client-urls=http://0.0.0.0:2379
+      - --data-dir=/etcd
+    volumes:
+      - travel_milvus_etcd:/etcd
+    healthcheck:
+      test: ["CMD", "etcdctl", "endpoint", "health"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  minio:
+    image: "${TRAVEL_DOCKERHUB_PREFIX:-${TRAVEL_REGISTRY_PREFIX:-}docker.io/}milvusdb/minio:RELEASE.2024-12-18T13-15-44Z"
+    environment:
+      MINIO_ROOT_USER: ${TRAVEL_MINIO_USER:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${TRAVEL_MINIO_PASSWORD:-minioadmin}
+    command: ["minio", "server", "/minio_data", "--console-address", ":9001"]
+    volumes:
+      - travel_milvus_minio:/minio_data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  milvus:
+    image: *milvus-image
+    command: ["milvus", "run", "standalone"]
+    security_opt:
+      - seccomp:unconfined
+    environment:
+      ETCD_ENDPOINTS: etcd:2379
+      MINIO_ADDRESS: minio:9000
+      MINIO_REGION: us-east-1
+      MINIO_ACCESS_KEY_ID: ${TRAVEL_MINIO_USER:-minioadmin}
+      MINIO_SECRET_ACCESS_KEY: ${TRAVEL_MINIO_PASSWORD:-minioadmin}
+    ports:
+      - "127.0.0.1:${TRAVEL_MILVUS_PORT:-19530}:19530"
+    volumes:
+      - travel_milvus:/var/lib/milvus
+    depends_on:
+      milvus-volume-init:
+        condition: service_completed_successfully
+      etcd:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9091/healthz"]
+      interval: 10s
+      start_period: 90s
+      timeout: 10s
+      retries: 6
+
+  postgres:
+    image: "${TRAVEL_DOCKERHUB_PREFIX:-${TRAVEL_REGISTRY_PREFIX:-}docker.io/}library/postgres:17"
+    profiles: [postgres]
+    environment:
+      POSTGRES_DB: travel
+      POSTGRES_USER: travel
+      POSTGRES_PASSWORD: ${TRAVEL_DB_PASSWORD:-travel-local}
+    ports:
+      - "127.0.0.1:${TRAVEL_DB_PORT:-5432}:5432"
+    volumes:
+      - travel_postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U travel -d travel"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  travel_milvus:
+  travel_milvus_etcd:
+  travel_milvus_minio:
+  travel_postgres:

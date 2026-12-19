@@ -1,0 +1,77 @@
+name: travel-planner
+
+x-runtime: &runtime
+  restart: unless-stopped
+  logging:
+    driver: local
+
+x-dockerhub-args: &dockerhub-args
+  TRAVEL_DOCKERHUB_PREFIX: "${TRAVEL_DOCKERHUB_PREFIX:-${TRAVEL_REGISTRY_PREFIX:-}docker.io/}"
+
+services:
+  frontend:
+    <<: *runtime
+    build:
+      context: ./frontend
+      args: *dockerhub-args
+    ports:
+      - "${TRAVEL_WEB_BIND:-127.0.0.1}:${TRAVEL_WEB_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  backend:
+    <<: *runtime
+    build:
+      context: ./backend
+      args: *dockerhub-args
+    environment:
+      TRAVEL_AGENT_URL: http://agent:8000
+      SPRING_DATASOURCE_URL: ${SPRING_DATASOURCE_URL:-jdbc:h2:file:/app/data/travel-api}
+      SPRING_DATASOURCE_USERNAME: ${SPRING_DATASOURCE_USERNAME:-sa}
+      SPRING_DATASOURCE_PASSWORD: ${SPRING_DATASOURCE_PASSWORD:-}
+    volumes:
+      - travel_backend_data:/app/data
+    depends_on:
+      agent:
+        condition: service_healthy
+
+  agent:
+    <<: *runtime
+    build:
+      context: ./agent
+      args:
+        <<: *dockerhub-args
+        TRAVEL_REGISTRY_PREFIX: "${TRAVEL_REGISTRY_PREFIX:-}"
+    environment:
+      BAILIAN_BASE_URL: ${BAILIAN_BASE_URL:-}
+      BAILIAN_API_KEY: ${BAILIAN_API_KEY:-}
+      BAILIAN_MODEL: ${BAILIAN_MODEL:-deepseek-v4.1-flash-1017}
+      AMAP_MCP_KEY: ${AMAP_MCP_KEY:-}
+      TRAVEL_MILVUS_URI: http://milvus:19530
+      MILVUS_COLLECTION: ${MILVUS_COLLECTION:-travel_guide_embeddings_v1}
+      CHECKPOINT_SQLITE_PATH: /app/data/checkpoints.sqlite3
+      CHECKPOINT_POSTGRES_DSN: ${CHECKPOINT_POSTGRES_DSN:-}
+    volumes:
+      - travel_agent_data:/app/data
+    depends_on:
+      milvus:
+        condition: service_healthy
+
+  milvus:
+    <<: *runtime
+    ports: !override []
+
+  etcd:
+    <<: *runtime
+
+  minio:
+    <<: *runtime
+
+  postgres:
+    <<: *runtime
+    ports: !override []
+
+volumes:
+  travel_backend_data:
+  travel_agent_data:

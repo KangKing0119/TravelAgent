@@ -1,0 +1,321 @@
+[
+  {
+    "name": "广州",
+    "aliases": [
+      "guangzhou"
+    ],
+    "summary": "从越秀山的城史走到西关水巷，沿路尝一口广式点心。",
+    "tags": [
+      "人文历史",
+      "美食",
+      "摄影"
+    ],
+    "hotel_area": "公园前或陈家祠地铁沿线",
+    "lunch": "云吞面 / 广式肠粉",
+    "dinner": "粤菜小馆 / 广式烧味",
+    "sources": [
+      {"id":"guangzhou-ref-museum","title":"广州博物馆 · 镇海楼参观指引","url":"https://www.guangzhoumuseum.cn/website_cn/Web/Visit/VisitGuide.aspx?id=13"},
+      {"id":"guangzhou-ref-routes","title":"广州市文化广电旅游局 · 文化旅游精品线路","url":"https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"}
+    ],
+    "places": [
+      {"id":"guangzhou-museum","name":"广州博物馆（镇海楼展区）","area":"越秀山","description":"在镇海楼展厅里看广州城史，成人票按10元估算，留意当天的参观公告。","tags":["历史","文化","室内","经典"],"minutes":80,"ticket":10,"sources":["guangzhou-ref-museum"],"closed_days":[0],"hours":[540,1050]},
+      {"id":"guangzhou-yuexiu","name":"越秀公园","area":"越秀山","description":"从公共园路选择一段短线，按体力安排越秀山坡道和台阶。","tags":["自然","户外","休闲","经典"],"minutes":85,"ticket":0,"sources":["guangzhou-ref-routes"]},
+      {"id":"guangzhou-shamian","name":"沙面历史街区","area":"荔湾沿江","description":"沿沙面的公共街道看近代建筑和街心绿地，室内场馆另查开放时间。","tags":["历史","文化","户外","摄影"],"minutes":75,"ticket":0,"sources":["guangzhou-ref-routes"]},
+      {"id":"guangzhou-yongqing","name":"永庆坊","area":"荔湾西关","description":"沿恩宁路一带看西关街巷与骑楼，预算按公共街区步行估算。","tags":["历史","文化","户外","美食"],"minutes":80,"ticket":0,"sources":["guangzhou-ref-routes"]}
+    ]
+  },
+  {
+    "name": "深圳",
+    "aliases": [
+      "shenzhen"
+    ],
+    "summary": "上午看城市与民俗，下午把时间留给海岸步道。",
+    "tags": [
+      "山水自然",
+      "亲子",
+      "摄影"
+    ],
+    "hotel_area": "市民中心或车公庙地铁沿线",
+    "lunch": "广式粉面 / 客家酿豆腐",
+    "dinner": "粤菜小馆 / 潮汕砂锅粥",
+    "sources": [
+      {"id":"shenzhen-ref-museum","title":"深圳博物馆 · 各馆址参观指南","url":"https://shenzhenmuseum.com/guide"},
+      {"id":"shenzhen-ref-parks","title":"深圳市政府 · 深圳湾公园开放及周边绿地","url":"https://www.sz.gov.cn/ztfw/gysy/wyw_183970/ywzsk_184570/content/post_12660949.html"},
+      {"id":"shenzhen-ref-lianhua","title":"深圳市城市管理和综合执法局 · 莲花山公园","url":"https://cgj.sz.gov.cn/xsmh/gysz/twf/zpq/content/post_10840227.html"}
+    ],
+    "places": [
+      {"id":"shenzhen-museum","name":"深圳博物馆（金田路馆）","area":"福田市民中心","description":"走访历史民俗展厅，了解深圳地方历史和民俗，按馆方最新入馆指引参观。","tags":["历史","文化","室内","亲子","经典"],"minutes":105,"ticket":0,"sources":["shenzhen-ref-museum"],"closed_days":[0],"hours":[600,1080]},
+      {"id":"shenzhen-lianhua","name":"莲花山公园","area":"福田市民中心","description":"从公园公共步道和广场选一段行程，按体力决定是否登坡。","tags":["自然","户外","休闲","经典"],"minutes":85,"ticket":0,"sources":["shenzhen-ref-lianhua"]},
+      {"id":"shenzhen-bay","name":"深圳湾公园","area":"深圳湾沿岸","description":"在滨海步道选一段看海湾和城市景观，保留步行折返时间。","tags":["自然","户外","摄影","经典"],"minutes":90,"ticket":0,"sources":["shenzhen-ref-parks"]},
+      {"id":"shenzhen-talent","name":"深圳人才公园","area":"深圳湾沿岸","description":"沿人才公园的湖岸公共步道轻松散步，可与深圳湾滨海段顺路游览。","tags":["自然","户外","摄影","休闲"],"minutes":75,"ticket":0,"sources":["shenzhen-ref-parks"]}
+    ]
+  },
+  {
+    "name": "东莞",
+    "aliases": [
+      "dongguan"
+    ],
+    "summary": "看一处岭南园林，再从贝丘遗址走到湖畔。",
+    "tags": [
+      "人文历史",
+      "山水自然",
+      "休闲"
+    ],
+    "hotel_area": "鸿福路或旗峰公园地铁沿线",
+    "lunch": "烧鹅濑粉 / 厚街濑粉",
+    "dinner": "莞味家常菜 / 客家酿豆腐",
+    "sources": [
+      {"id":"dongguan-ref-keyuan","title":"东莞市可园博物馆 · 开放时间及票价","url":"https://dgkeyuan.org/article/102585.html"},
+      {"id":"dongguan-ref-haogang","title":"东莞市南城街道 · 蚝岗遗址博物馆","url":"https://www.dg.gov.cn/nancheng/ztlm/dzzgyzbwg/index.html"},
+      {"id":"dongguan-ref-haogang-hours","title":"东莞市南城街道 · 蚝岗遗址博物馆展览须知","url":"https://www.dg.gov.cn/nancheng/jjnc/gzdt/content/mpost_4357696.html"},
+      {"id":"dongguan-ref-parks","title":"东莞市人民政府 · 东莞旅游景区名录","url":"https://www.dg.gov.cn/zdlyxxgk/lyscjgzf/cyzl/content/post_2263757.html"}
+    ],
+    "places": [
+      {"id":"dongguan-keyuan","name":"东莞可园博物馆（园林古建筑）","area":"莞城可园","description":"看岭南园林的庭院布局与建筑细部，古建筑区成人票按8元估算，出发前核对馆方公告。","tags":["历史","文化","户外","经典"],"minutes":85,"ticket":8,"sources":["dongguan-ref-keyuan"],"closed_days":[1],"hours":[540,1050]},
+      {"id":"dongguan-haogang","name":"东莞蚝岗遗址博物馆","area":"南城胜和","description":"结合遗址和出土文物了解早期聚落与生活，临时展览开放安排以馆方当期公告为准。","tags":["历史","文化","室内","亲子"],"minutes":75,"ticket":0,"sources":["dongguan-ref-haogang","dongguan-ref-haogang-hours"],"closed_days":[0]},
+      {"id":"dongguan-qifeng","name":"旗峰公园","area":"东城黄旗山","description":"走黄旗山城市公园内旗峰片区的公共园路，短程游览也可在山脚折返。","tags":["自然","户外","休闲"],"minutes":85,"ticket":0,"sources":["dongguan-ref-parks"]},
+      {"id":"dongguan-songshan","name":"松山湖公共滨湖步道","area":"松山湖","description":"在临湖公共路段选一段散步，收费停车、骑行和活动单独核对。","tags":["自然","户外","摄影","休闲"],"minutes":95,"ticket":0,"sources":["dongguan-ref-parks"]}
+    ]
+  },
+  {
+    "name": "佛山",
+    "aliases": [
+      "foshan"
+    ],
+    "summary": "看祖庙和彩塑，到老街听一段岭南故事。",
+    "tags": [
+      "人文历史",
+      "美食",
+      "摄影"
+    ],
+    "hotel_area": "祖庙或普君北路地铁沿线",
+    "lunch": "顺德双皮奶 / 陈村粉",
+    "dinner": "粤菜小馆 / 顺德鱼料理",
+    "sources": [
+      {"id":"foshan-ref-zumiao","title":"广东省外事办公室 · 佛山祖庙博物馆","url":"https://www.gdfao.gov.cn/zwgk/zdly/fss/content/post_1333504.html"},
+      {"id":"foshan-ref-street","title":"广东省委港澳工作办公室 · 佛山岭南天地","url":"https://www.gdhmo.gov.cn/tsjd/content/post_58777.html"},
+      {"id":"foshan-ref-opera","title":"广东省人民政府侨务办公室 · 佛山粤剧文化展示阵地","url":"https://www.qb.gd.gov.cn/jrqx/content/post_1268080.html"},
+      {"id":"foshan-ref-lake","title":"文化和旅游部 · 佛山千灯湖片区","url":"https://mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/gd/202208/t20220823_935499.html"}
+    ],
+    "places": [
+      {"id":"foshan-zumiao","name":"佛山祖庙博物馆","area":"禅城祖庙","description":"看祖庙古建筑与民间工艺，成人票按20元估算，活动和演出时段以馆方公告为准。","tags":["历史","文化","户外","经典"],"minutes":95,"ticket":20,"sources":["foshan-ref-zumiao"]},
+      {"id":"foshan-lingnan","name":"岭南天地公共街巷","area":"禅城祖庙","description":"从东华里一带走访保护更新后的历史街巷，展览、演出与商铺消费另计。","tags":["历史","文化","户外","美食","摄影"],"minutes":80,"ticket":0,"sources":["foshan-ref-street"]},
+      {"id":"foshan-opera","name":"广东粤剧博物馆","area":"禅城普君","description":"在兆祥黄公祠的展厅了解粤剧历史、戏服与舞台，出发前核对馆方公告。","tags":["历史","文化","室内"],"minutes":75,"ticket":0,"sources":["foshan-ref-opera"],"closed_days":[0],"hours":[540,1020]},
+      {"id":"foshan-qiandeng","name":"千灯湖公园","area":"南海桂城","description":"在千灯湖公共岸线和步道散步，灯光演出按当地公告另查。","tags":["自然","户外","摄影","休闲"],"minutes":85,"ticket":0,"sources":["foshan-ref-lake"]}
+    ]
+  },
+  {
+    "name": "昆明",
+    "aliases": [
+      "kunming"
+    ],
+    "summary": "从翠湖走到滇池，在古镇和展馆认识春城。",
+    "tags": [
+      "山水自然",
+      "人文历史",
+      "美食"
+    ],
+    "hotel_area": "东风广场或五一路地铁沿线",
+    "lunch": "过桥米线 / 小锅米线",
+    "dinner": "滇味小馆 / 汽锅鸡",
+    "sources": [
+      {"id":"kunming-ref-lake","title":"云南省委宣传部 · 昆明翠湖与滇池观鸥点","url":"https://www.ynxc.gov.cn/html/2024/dongtailunbo_1022/3028401.html"},
+      {"id":"kunming-ref-museum","title":"云南民族博物馆 · 馆况与参观信息","url":"https://www.ynnmuseum.cn/about/index.html"},
+      {"id":"kunming-ref-town","title":"文化和旅游部 · 官渡古镇旅行线路","url":"https://zhuanti.mct.gov.cn/yn_detail/332.html"}
+    ],
+    "places": [
+      {"id":"kunming-cuihu","name":"翠湖公园","area":"五华翠湖","description":"沿翠湖走公共园路，季节合适时可观察水鸟，按当日情况挑选短线。","tags":["自然","户外","摄影","经典"],"minutes":80,"ticket":0,"sources":["kunming-ref-lake"]},
+      {"id":"kunming-haigeng","name":"海埂大坝","area":"滇池北岸","description":"选一段坝顶公共步道远眺滇池与西山，冬季观鸥也以现场条件为准。","tags":["自然","户外","摄影","经典"],"minutes":90,"ticket":0,"sources":["kunming-ref-lake"]},
+      {"id":"kunming-ethnic","name":"云南民族博物馆","area":"滇池北岸","description":"从民族服饰、工艺或生活器具展中选看一两条展线，参观基本陈列。","tags":["历史","文化","室内","亲子"],"minutes":100,"ticket":0,"sources":["kunming-ref-museum"],"closed_days":[0]},
+      {"id":"kunming-guandu","name":"官渡古镇","area":"官渡古镇","description":"在公共街巷看传统建筑，非遗体验和单独运营的场馆另查。","tags":["历史","文化","户外","美食"],"minutes":85,"ticket":0,"sources":["kunming-ref-town"]}
+    ]
+  },
+  {
+    "name": "福州",
+    "aliases": [
+      "fuzhou"
+    ],
+    "summary": "逛榕城巷弄与湖边园路，再去烟台山看街巷高低。",
+    "tags": [
+      "人文历史",
+      "山水自然",
+      "美食"
+    ],
+    "hotel_area": "东街口或南门兜地铁沿线",
+    "lunch": "鱼丸 / 肉燕",
+    "dinner": "福州家常菜 / 荔枝肉",
+    "sources": [
+      {"id":"fuzhou-ref-oldtown","title":"福州市人民政府 · 三坊七巷与烟台山街区","url":"https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202510/t20251006_5086653.htm"},
+      {"id":"fuzhou-ref-park","title":"福州市人民政府 · 市区公园价费公示","url":"https://www.fuzhou.gov.cn/zwgk/jgysf/jfgs/201506/t20150616_76046.htm"},
+      {"id":"fuzhou-ref-museum","title":"福建省文化和旅游厅 · 福建博物院开放时间","url":"https://wlt.fujian.gov.cn/hdjl/wdxd/202502/t20250221_6766731.htm"},
+      {"id":"fuzhou-ref-museum-free","title":"福建省文化和旅游厅 · 福建博物院开放与门票","url":"https://wlt.fujian.gov.cn/hdjl/wdxd/202112/t20211210_5791615.htm"}
+    ],
+    "places": [
+      {"id":"fuzhou-lanes","name":"三坊七巷历史文化街区","area":"鼓楼老城","description":"沿南后街和相邻公共坊巷看传统街区格局，院落展馆单独查票。","tags":["历史","文化","户外","美食","经典"],"minutes":90,"ticket":0,"sources":["fuzhou-ref-oldtown"]},
+      {"id":"fuzhou-westlake","name":"福州西湖公园","area":"西湖与湖头街","description":"沿水边挑选一段公共园路，园内游船和其他项目另计。","tags":["自然","户外","摄影","休闲"],"minutes":80,"ticket":0,"sources":["fuzhou-ref-park"]},
+      {"id":"fuzhou-museum","name":"福建博物院","area":"西湖与湖头街","description":"在基本陈列中选看福建历史、工艺或相关专题，付费特展另查。","tags":["历史","文化","室内","亲子","经典"],"minutes":105,"ticket":0,"sources":["fuzhou-ref-museum","fuzhou-ref-museum-free"],"closed_days":[0],"hours":[540,1080]},
+      {"id":"fuzhou-yantai","name":"烟台山历史风貌区","area":"仓山烟台山","description":"在烟台山公共街巷和公园选一段短线，坡路多，可减少上下坡。","tags":["历史","文化","户外","摄影"],"minutes":80,"ticket":0,"sources":["fuzhou-ref-oldtown","fuzhou-ref-park"]}
+    ]
+  },
+  {
+    "name": "泉州",
+    "aliases": [
+      "quanzhou"
+    ],
+    "summary": "走过古城街口与石塔，在展馆里读懂泉州的海洋往来。",
+    "tags": [
+      "人文历史",
+      "美食",
+      "摄影"
+    ],
+    "hotel_area": "鲤城古城或丰泽东湖片区",
+    "lunch": "面线糊 / 肉粽",
+    "dinner": "闽南小馆 / 姜母鸭",
+    "sources": [
+      {"id":"quanzhou-ref-oldtown","title":"泉州市人民政府 · 古城开元寺与西街步行线路","url":"https://www.quanzhou.gov.cn/lyb/lyxw/202104/t20210426_2549448.htm"},
+      {"id":"quanzhou-ref-kaiyuan","title":"泉州市人民政府 · 开元寺景点介绍","url":"https://www.quanzhou.gov.cn/lyb/lytj/rmjdtj/202202/t20220224_2699974.htm"},
+      {"id":"quanzhou-ref-maritime","title":"泉州市人民政府 · 泉州系列遗产展示馆","url":"https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202107/t20210730_2595992.htm"},
+      {"id":"quanzhou-ref-heritage","title":"泉州市人民政府 · 泉州非物质文化遗产馆","url":"https://quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202307/t20230704_2900255.htm"}
+    ],
+    "places": [
+      {"id":"quanzhou-kaiyuan","name":"泉州开元寺","area":"鲤城西街","description":"在院落公共参观区看东西石塔与寺院建筑，参观时遵守场所指引。","tags":["历史","文化","户外","经典"],"minutes":80,"ticket":0,"sources":["quanzhou-ref-oldtown","quanzhou-ref-kaiyuan"]},
+      {"id":"quanzhou-weststreet","name":"西街历史街区","area":"鲤城西街","description":"从开元寺附近沿公共街巷慢走，留时间看古城街景和品尝小吃。","tags":["文化","户外","美食","摄影","经典"],"minutes":75,"ticket":0,"sources":["quanzhou-ref-oldtown"]},
+      {"id":"quanzhou-maritime","name":"泉州海外交通史博物馆","area":"丰泽东湖","description":"从海洋商贸和传统舟船展线中选看，开放安排以馆方当期公告为准。","tags":["历史","文化","室内","亲子"],"minutes":105,"ticket":0,"sources":["quanzhou-ref-maritime"],"closed_days":[0],"hours":[540,1020]},
+      {"id":"quanzhou-heritage","name":"泉州非物质文化遗产馆","area":"丰泽侨乡体育中心","description":"看闽南非遗展品与工坊陈列，互动活动按馆方当日安排。","tags":["文化","室内","亲子"],"minutes":85,"ticket":0,"sources":["quanzhou-ref-heritage"],"closed_days":[0],"hours":[540,1020]}
+    ]
+  },
+  {
+    "name": "南宁",
+    "aliases": [
+      "nanning"
+    ],
+    "summary": "逛邕城老街，在青秀山和湖边留半日散步。",
+    "tags": [
+      "山水自然",
+      "人文历史",
+      "美食"
+    ],
+    "hotel_area": "朝阳广场或南湖地铁沿线",
+    "lunch": "老友粉 / 生榨米粉",
+    "dinner": "桂味家常菜 / 柠檬鸭",
+    "sources": [
+      {"id":"nanning-ref-hill","title":"文化和旅游部 · 青秀山景区游览与门票","url":"https://www.mct.gov.cn/whzx/qgwhxxlb/gx/202504/t20250416_959426.htm"},
+      {"id":"nanning-ref-museum","title":"广西民族博物馆 · 场馆官网","url":"https://www.amgx.org.cn/"},
+      {"id":"nanning-ref-lake","title":"广西住建厅 · 广西城市公园专项规划","url":"https://zjt.gxzf.gov.cn/zfxxgk/fdzdgknr/yjzj1/P020230719410114428615.pdf#page=155"},
+      {"id":"nanning-ref-oldtown","title":"广西文化和旅游厅 · 三街两巷文化街区","url":"https://wlt.gxzf.gov.cn/zfxxgk/fdzdgknr/ghjh/zcqgh/P020230620380172377469.pdf#page=118"}
+    ],
+    "places": [
+      {"id":"nanning-qingxiu","name":"青秀山风景区","area":"青秀山","description":"选园内相邻的园林点位步行，成人票暂按20元估算，观光交通另计。","tags":["自然","户外","摄影","经典"],"minutes":135,"ticket":20,"sources":["nanning-ref-hill"]},
+      {"id":"nanning-ethnic","name":"广西民族博物馆","area":"青秀山","description":"围绕铜鼓、服饰与日常器物选择常设展，入馆指引以馆方当天公告为准。","tags":["历史","文化","室内","亲子"],"minutes":100,"ticket":0,"sources":["nanning-ref-museum"],"closed_days":[0]},
+      {"id":"nanning-nanhu","name":"南湖公园","area":"青秀南湖","description":"沿南湖公共步道走一段，可随体力缩短路线。","tags":["自然","户外","摄影","休闲"],"minutes":80,"ticket":0,"sources":["nanning-ref-lake"]},
+      {"id":"nanning-alleys","name":"三街两巷历史文化街区","area":"兴宁朝阳","description":"走兴宁路与金狮巷等公共街巷看骑楼和传统民居，院落展馆另查。","tags":["历史","文化","户外","美食","经典"],"minutes":85,"ticket":0,"sources":["nanning-ref-oldtown"]}
+    ]
+  },
+  {
+    "name": "南昌",
+    "aliases": [
+      "nanchang"
+    ],
+    "summary": "从城中广场走到赣江畔，在省博读赣鄱历史。",
+    "tags": [
+      "人文历史",
+      "山水自然",
+      "美食"
+    ],
+    "hotel_area": "八一广场或红谷滩地铁沿线",
+    "lunch": "南昌拌粉 / 瓦罐汤",
+    "dinner": "赣菜小馆 / 鄱阳湖鱼菜",
+    "sources": [
+      {"id":"nanchang-ref-tower","title":"南昌市人民政府 · 滕王阁介绍","url":"https://www.nc.gov.cn/ncszf/rwfg/202505/caef4edf190a44099b002d0891a3d0f8.shtml"},
+      {"id":"nanchang-ref-square","title":"南昌市西湖区人民政府 · 八一广场","url":"https://xhq.nc.gov.cn/xhqrmzf/yzxhq/201708/ea87cf6a37cf486d8ddf5e763dba4e52.shtml"},
+      {"id":"nanchang-ref-river","title":"南昌市红谷滩区人民政府 · 秋水广场","url":"https://hgt.nc.gov.cn/hgtqrmzf/hgtfm/202604/85e25dfb797d41b983f074d55fcdf92f.shtml"},
+      {"id":"nanchang-ref-museum","title":"南昌市教育局 · 江西省博物馆到访指南","url":"https://edu.nc.gov.cn/ncjyj/xjzx/202206/8720958eb0954706aad51871cb9dd575/files/dace8f1e5cc04c51ba53eec41e8298f8.pdf#page=6"}
+    ],
+    "places": [
+      {"id":"nanchang-tower","name":"滕王阁旅游区","area":"赣江东岸","description":"沿景区看赣江与楼阁风貌，核心区成人日间票暂按50元估算，演出另计。","tags":["历史","文化","户外","摄影","经典"],"minutes":105,"ticket":50,"sources":["nanchang-ref-tower"]},
+      {"id":"nanchang-bayi","name":"八一广场","area":"八一广场","description":"沿广场公共区域看空间布局与纪念塔外景，集会等临时安排以现场为准。","tags":["历史","文化","户外","摄影"],"minutes":70,"ticket":0,"sources":["nanchang-ref-square"]},
+      {"id":"nanchang-museum","name":"江西省博物馆","area":"红谷滩江北段","description":"在省博物馆选看江西历史或陶瓷等基本陈列，出发前核对入馆方式。","tags":["历史","文化","室内","亲子","经典"],"minutes":105,"ticket":0,"sources":["nanchang-ref-museum"],"closed_days":[0]},
+      {"id":"nanchang-qiushui","name":"秋水广场","area":"红谷滩赣江岸","description":"白天沿赣江西岸公共步道散步，独立的喷泉演出时段另查。","tags":["自然","户外","摄影","休闲"],"minutes":75,"ticket":0,"sources":["nanchang-ref-river"]}
+    ]
+  },
+  {
+    "name": "贵阳",
+    "aliases": [
+      "guiyang"
+    ],
+    "summary": "沿着山城的园路和河岸走，再去展厅里认识贵州。",
+    "tags": [
+      "山水自然",
+      "人文历史",
+      "美食"
+    ],
+    "hotel_area": "大十字或观山湖地铁沿线",
+    "lunch": "肠旺面 / 牛肉粉",
+    "dinner": "贵州酸汤鱼 / 黔味家常菜",
+    "sources": [
+      {"id":"guiyang-ref-park","title":"贵阳市政府 · 黔灵山公园参观信息","url":"https://yunyan.english.guiyang.gov.cn/2026-04/30/c_1180122.htm"},
+      {"id":"guiyang-ref-park-price","title":"贵州省发展和改革委员会 · 景区门票与园内交通价格","url":"https://fgw.guizhou.gov.cn/zwgk/zdlyxx/jffw/jyfwxsfml/202601/P020260205668047355774.pdf#page=1"},
+      {"id":"guiyang-ref-street","title":"贵阳贵安文旅 · 甲秀楼和文昌阁游览线路","url":"https://www.yp.gov.cn/contents/2026/09/21/receive-8306cdd9-b5a3-4ebc-bc76-57003668d510.html"},
+      {"id":"guiyang-ref-museum","title":"贵州省博物馆 · 参观开放信息","url":"https://ww.gzmuseum.com/"}
+    ],
+    "places": [
+      {"id":"guiyang-qianling","name":"黔灵山公园","area":"云岩黔灵山","description":"挑一段山脚和湖边园路，公园入园、索道及临时管控以官方公告为准。","tags":["自然","户外","摄影","经典"],"minutes":110,"ticket":0,"sources":["guiyang-ref-park","guiyang-ref-park-price"]},
+      {"id":"guiyang-jiaxiu","name":"甲秀楼南明河步行段","area":"南明河老城","description":"从南明河公共岸线观赏甲秀楼，登楼及翠微园按场馆公告单独安排。","tags":["历史","文化","户外","摄影","经典"],"minutes":75,"ticket":0,"sources":["guiyang-ref-street"]},
+      {"id":"guiyang-wenchang","name":"文昌阁周边街巷","area":"云岩文昌阁","description":"在公共街巷看文昌阁外观，可顺路看老城街景，入阁另查规定。","tags":["历史","文化","户外","摄影"],"minutes":70,"ticket":0,"sources":["guiyang-ref-street"]},
+      {"id":"guiyang-museum","name":"贵州省博物馆","area":"观山湖片区","description":"从贵州历史与民族文化基本陈列中选看一条展线，入馆前核对馆方公告。","tags":["历史","文化","室内","亲子"],"minutes":105,"ticket":0,"sources":["guiyang-ref-museum"],"closed_days":[0]}
+    ]
+  },
+  {
+    "name": "惠州",
+    "aliases": [
+      "huizhou"
+    ],
+    "summary": "在西湖、红花湖和东江之间，慢慢走读惠州。",
+    "tags": [
+      "山水自然",
+      "人文历史",
+      "休闲"
+    ],
+    "hotel_area": "惠城西湖或江北市民乐园周边",
+    "lunch": "惠州汤粉 / 横沥汤粉",
+    "dinner": "客家酿豆腐 / 盐焗鸡",
+    "sources": [
+      {"id":"huizhou-ref-lake","title":"惠州市文广旅体局 · 惠州西湖与红花湖文化节点","url":"https://wgltj.huizhou.gov.cn/gkmlpt/content/5/5823/post_5823398.html"},
+      {"id":"huizhou-ref-museum","title":"惠州市文广旅体局 · 惠州市博物馆免费开放与基本陈列","url":"https://wgltj.huizhou.gov.cn/zwgk/bmwj/tzgg/content/post_5809904.html"},
+      {"id":"huizhou-ref-dongpo","title":"惠州市民政局 · 白鹤峰东坡祠与纪念馆","url":"https://mzj.huizhou.gov.cn/bmfw/qhdm/content/post_5454227.html"}
+    ],
+    "places": [
+      {"id":"huizhou-westlake","name":"惠州西湖景区","area":"惠城西湖","description":"走一段公共湖岸看堤、桥和湖面，游船与付费体验另计。","tags":["自然","户外","摄影","经典"],"minutes":95,"ticket":0,"sources":["huizhou-ref-lake"]},
+      {"id":"huizhou-honghua","name":"红花湖景区","area":"惠城红花湖","description":"只安排开放的公共步行段，遇水位变化、施工或分段管制时按公告调整。","tags":["自然","户外","摄影","休闲"],"minutes":100,"ticket":0,"sources":["huizhou-ref-lake"]},
+      {"id":"huizhou-museum","name":"惠州市博物馆","area":"江北市民乐园","description":"看东江流域文明和惠州历史相关陈列，赴江北馆址前核对馆方安排。","tags":["历史","文化","室内","亲子"],"minutes":90,"ticket":0,"sources":["huizhou-ref-museum"],"closed_days":[0]},
+      {"id":"huizhou-dongpo","name":"东坡祠（东坡纪念馆）","area":"惠城桥东白鹤峰","description":"从纪念馆展陈认识苏轼寓惠经历，院落与展厅开放按馆方公告。","tags":["历史","文化","室内"],"minutes":80,"ticket":0,"sources":["huizhou-ref-dongpo","huizhou-ref-lake"],"closed_days":[0]}
+    ]
+  },
+  {
+    "name": "珠海",
+    "aliases": [
+      "zhuhai"
+    ],
+    "summary": "沿情侣路看海、看岛，也留时间去老村和展馆。",
+    "tags": [
+      "山水自然",
+      "摄影",
+      "人文历史"
+    ],
+    "hotel_area": "香洲情侣中路或拱北周边",
+    "lunch": "广式茶点 / 海鲜粥",
+    "dinner": "粤式家常菜 / 珠海海鲜",
+    "sources": [
+      {"id":"zhuhai-ref-museum","title":"珠海博物馆 · 开放时间与参观制度","url":"https://www.zhmuseum.org.cn/home/xinxigonggaoInfo?id=79"},
+      {"id":"zhuhai-ref-coast","title":"珠海市人民政府 · 滨海观光体验线路","url":"https://www.zhuhai.gov.cn/sq/ngfq/jtzx/content/post_3511147.html"},
+      {"id":"zhuhai-ref-island","title":"珠海市人民政府 · 情侣路与日月贝","url":"https://www.zhuhai.gov.cn/sjb/xw/yw/content/post_3819461.html"},
+      {"id":"zhuhai-ref-beishan","title":"珠海市自然资源局 · 北山历史文化名村","url":"https://zrzyj.zhuhai.gov.cn/zwgk/ztzl/mcjs/content/post_3947909.html"}
+    ],
+    "places": [
+      {"id":"zhuhai-museum","name":"珠海博物馆","area":"香洲海虹","description":"从本地考古、历史与海洋文化展线中选看，观展按馆方最新公告。","tags":["历史","文化","室内","亲子","经典"],"minutes":95,"ticket":0,"sources":["zhuhai-ref-museum"],"closed_days":[0],"hours":[540,1020]},
+      {"id":"zhuhai-fisher","name":"情侣中路与珠海渔女","area":"香洲香炉湾","description":"在渔女雕像附近走一段公共滨海步道，按天气和海边情况决定停留时长。","tags":["自然","户外","摄影","经典"],"minutes":85,"ticket":0,"sources":["zhuhai-ref-coast"]},
+      {"id":"zhuhai-island","name":"野狸岛与日月贝外观","area":"香洲野狸岛","description":"沿步行区域看野狸岛岸线和大剧院外景，剧院演出需另购票。","tags":["自然","文化","户外","摄影","经典"],"minutes":90,"ticket":0,"sources":["zhuhai-ref-coast","zhuhai-ref-island"]},
+      {"id":"zhuhai-beishan","name":"北山历史文化名村","area":"香洲南屏北山","description":"在公共巷弄看村落建筑和更新后的街区，展览、商铺和活动另查。","tags":["历史","文化","户外","美食"],"minutes":75,"ticket":0,"sources":["zhuhai-ref-beishan"]}
+    ]
+  }
+]

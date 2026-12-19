@@ -1,0 +1,12 @@
+*
+!Dockerfile
+!.dockerignore
+!pyproject.toml
+!uv.lock
+!travel_agent/
+!travel_agent/**
+
+**/__pycache__
+**/*.py[cod]
+**/.env
+**/.env.*
